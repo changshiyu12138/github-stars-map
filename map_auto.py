@@ -3,6 +3,7 @@
 # 人工补充请写在 map.py。
 AUTO_NOTES = {
     "D4Vinci/Scrapling": ("crawl-browser", "支持全流程的网页爬取与数据抓取框架。"),
+    "Ebony-Vinyl/dsh-our-free-model": ("ai-agent", "为 dsh 提供免费大模型接入插件"),
     "Eglantine-Community/Eglantine": ("games", "实验性的任天堂 Switch 2 模拟器"),
     "Hithink-Tech-Org/Financial-API": ("finance", "提供A股实时及历史行情等金融数据API服务"),
     "JiaFeiMiao-K-Cat/DiscImageStudio": ("tools", "用于处理和管理光盘镜像文件的软件"),
