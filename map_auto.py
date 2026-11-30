@@ -16,6 +16,7 @@ AUTO_NOTES = {
     "bilawalsidhu/gods-eye-view": ("tools", "在浏览器中实时模拟间谍卫星并展示空间情报。"),
     "ccch1mneyyy/dsh-Go": ("ai-agent", "在手机上运行和遥控 DeepSeek AI 智能体的应用"),
     "concord-net/FlClash": ("security", "基于ClashMeta的多平台代理客户端"),
+    "dragon-hh/ai-boshu-crawler": ("crawl-browser", "抓取B站、抖音等平台创作者数据的AI工作流"),
     "du-du-wang/silicon-canvas": ("ai-infra", "用于生成芯片架构和数据流等可视化图像的AI工具"),
     "firecrawl/firecrawl": ("ai-agent", "为 AI 智能体提供统一数据抓取和搜索 API。"),
     "flaresocialapp/Flare": ("rss-news", "多平台社交和RSS聚合阅读应用"),
