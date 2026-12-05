@@ -28,16 +28,23 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 
       - name: 拉取 Star 列表
+        env:
+          # 用内置 token 认证：匿名访问 api.github.com 只有 60 次/小时/IP 的额度，
+          # Actions runner 是共享出口 IP，极易被限流触发 403；
+          # 认证后限额提升到 5000 次/小时，可彻底消除该问题。
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python <<'PY'
-          import json, time, urllib.request
+          import json, os, time, urllib.request
 
-          # Star 列表是公开数据，走 /users/{user}/starred 无需任何认证，
-          # 因此本工作流不需要配置任何 PAT secret。
+          # Star 列表虽是公开数据，但匿名访问受 60 次/小时/IP 限制，
+          # Actions runner 共享 IP，很容易被限流（403）。
+          # 带上 GITHUB_TOKEN 后限额提升到 5000 次/小时。
           USER = 'changshiyu12138'
           headers = {
               'Accept': 'application/vnd.github.star+json',
               'User-Agent': 'github-actions-star-sync',
+              'Authorization': f"Bearer {os.environ['GITHUB_TOKEN']}",
           }
           items, page = [], 1
           while True:
