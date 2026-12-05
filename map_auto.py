@@ -26,6 +26,7 @@ AUTO_NOTES = {
     "obra/superpowers": ("ai-agent", "用于智能体技能和开发流程的框架。"),
     "pbakaus/impeccable": ("ai-agent", "为编码智能体提供设计词汇和审查工具。"),
     "sherlock-project/sherlock": ("security", "根据用户名查找社交媒体账号的 OSINT 工具"),
+    "simeydotme/pokemon-cards-css": ("frontend", "用高级 CSS 实现宝可梦卡片特效样式"),
     "songloft-org/songloft": ("media", "插件化的免费音乐服务器，支持无广告播放。"),
     "suoha888/Trader-Archives": ("finance", "收录顶级交易员推特内容与交易数据湖。"),
     "togg53192-cmd/jailbreaks": ("security", "收集各种越狱方法和脚本的仓库"),
