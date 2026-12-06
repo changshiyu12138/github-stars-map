@@ -23,6 +23,7 @@ AUTO_NOTES = {
     "google-labs-code/stitch-skills": ("ai-agent", "为 Stitch MCP 提供智能体技能库"),
     "heartleo/zlib": ("reading", "Z-Library 电子书搜索下载及推送工具"),
     "makepad/relax": ("system", "用 Rust 实现的 JIT 编译器"),
+    "nya-owo/cloudy": ("media", "第三方网易云音乐桌面客户端"),
     "obra/superpowers": ("ai-agent", "用于智能体技能和开发流程的框架。"),
     "pbakaus/impeccable": ("ai-agent", "为编码智能体提供设计词汇和审查工具。"),
     "sherlock-project/sherlock": ("security", "根据用户名查找社交媒体账号的 OSINT 工具"),
