@@ -23,6 +23,7 @@ AUTO_NOTES = {
     "google-labs-code/stitch-skills": ("ai-agent", "为 Stitch MCP 提供智能体技能库"),
     "heartleo/zlib": ("reading", "Z-Library 电子书搜索下载及推送工具"),
     "makepad/relax": ("system", "用 Rust 实现的 JIT 编译器"),
+    "margbug01/MyDouyin": ("media", "原生抖音与红果短剧桌面客户端"),
     "nya-owo/cloudy": ("media", "第三方网易云音乐桌面客户端"),
     "obra/superpowers": ("ai-agent", "用于智能体技能和开发流程的框架。"),
     "pbakaus/impeccable": ("ai-agent", "为编码智能体提供设计词汇和审查工具。"),
@@ -31,6 +32,6 @@ AUTO_NOTES = {
     "songloft-org/songloft": ("media", "插件化的免费音乐服务器，支持无广告播放。"),
     "suoha888/Trader-Archives": ("finance", "收录顶级交易员推特内容与交易数据湖。"),
     "togg53192-cmd/jailbreaks": ("security", "收集各种越狱方法和脚本的仓库"),
-    "wrong-nebula/forma": ("ai-agent", "为 AI 智能体设计的 3D 建模引擎和 MCP 服务器"),
+    "wrong-nebula/sculta": ("ai-agent", "为 AI 智能体设计的纯 Rust 3D 建模引擎"),
     "xiaoyang111222/cn-math-taxonomy": ("learning", "包含中小学数学等学科知识图谱及题库。"),
 }
