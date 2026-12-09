@@ -20,6 +20,7 @@ AUTO_NOTES = {
     "du-du-wang/silicon-canvas": ("ai-infra", "用于生成芯片架构和数据流等可视化图像的AI工具"),
     "firecrawl/firecrawl": ("ai-agent", "为 AI 智能体提供统一数据抓取和搜索 API。"),
     "flaresocialapp/Flare": ("rss-news", "多平台社交和RSS聚合阅读应用"),
+    "google-gemini/demolab": ("ai-agent", "用于构建和复现 Gemini 模型演示的技能与脚本"),
     "google-labs-code/stitch-skills": ("ai-agent", "为 Stitch MCP 提供智能体技能库"),
     "heartleo/zlib": ("reading", "Z-Library 电子书搜索下载及推送工具"),
     "makepad/relax": ("system", "用 Rust 实现的 JIT 编译器"),
