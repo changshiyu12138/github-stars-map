@@ -34,6 +34,7 @@ AUTO_NOTES = {
     "songloft-org/songloft": ("media", "插件化的免费音乐服务器，支持无广告播放。"),
     "suoha888/Trader-Archives": ("finance", "收录顶级交易员推特内容与交易数据湖。"),
     "togg53192-cmd/jailbreaks": ("security", "收集各种越狱方法和脚本的仓库"),
+    "walidboulanouar/freefall": ("ai-agent", "macOS 上的语音与屏幕 AI 智能体助手"),
     "wrong-nebula/sculta": ("ai-agent", "为 AI 智能体设计的纯 Rust 3D 建模引擎"),
     "xiaoyang111222/cn-math-taxonomy": ("learning", "包含中小学数学等学科知识图谱及题库。"),
 }
