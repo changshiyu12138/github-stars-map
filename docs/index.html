@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub Stars Map · 我的星标项目</title>
+<meta name="description" content="按主题分类整理的 GitHub 星标项目收藏夹">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GitHub Stars Map">
+<meta property="og:title" content="GitHub Stars Map · 我的星标项目">
+<meta property="og:description" content="216 个星标项目 · 15 个主题分类 · 数据每 6 小时自动同步">
+<link rel="canonical" href="https://changshiyu12138.github.io/github-stars-map/">
+<meta property="og:url" content="https://changshiyu12138.github.io/github-stars-map/">
+<meta property="og:image" content="https://changshiyu12138.github.io/github-stars-map/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GitHub Stars Map · 我的 GitHub 星标项目，按主题分类整理">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GitHub Stars Map · 我的星标项目">
+<meta name="twitter:description" content="216 个星标项目 · 15 个主题分类 · 数据每 6 小时自动同步">
+<meta name="twitter:image" content="https://changshiyu12138.github.io/github-stars-map/cover.png">
+<link rel="image_src" href="https://changshiyu12138.github.io/github-stars-map/cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%230969da'%3E%3Cpath d='M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#f6f8fa">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('gsm-theme');
+    var dark = t === 'dark' || (!t && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+    if (dark) {
+      document.documentElement.classList.add('dark');
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.setAttribute('content', '#0d1117');
+    }
+  } catch (e) {}
+})();
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ['ui-sans-serif', '-apple-system', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'sans-serif'],
+      },
+    },
+  },
+};
+</script>
+<style>
+  html { color-scheme: light; }
+  html.dark { color-scheme: dark; }
+  body { font-family: ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-thumb { background: #d8dee4; border-radius: 8px; border: 2px solid transparent; background-clip: content-box; }
+  ::-webkit-scrollbar-thumb:hover { background: #c4ccd4; background-clip: content-box; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  html.dark ::-webkit-scrollbar-thumb { background: #30363d; }
+  html.dark ::-webkit-scrollbar-thumb:hover { background: #3d444d; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+  @keyframes cardIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .card-in { animation: cardIn .3s ease-out backwards; }
+  @keyframes softPulse { 50% { opacity: .35; } }
+  .soft-pulse { animation: softPulse 1.6s ease-in-out infinite; }
+  ::selection { background: #dbeafe; }
+  html.dark ::selection { background: rgba(56, 139, 253, .38); }
+  .particle-canvas {
+    -webkit-mask-image: linear-gradient(to bottom, black 0%, black 55%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 0%, black 55%, transparent 100%);
+  }
+</style>
+<script crossorigin src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+<script crossorigin src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@babel/standalone@7.26.4/babel.min.js"></script>
+</head>
+<body class="bg-[#f6f8fa] text-[#24292f] antialiased transition-colors duration-300 dark:bg-[#0d1117] dark:text-[#e6edf3]">
+<noscript>需要启用 JavaScript 才能浏览此页面。</noscript>
+<div id="root"></div>
+
+<script id="builtin-data" type="application/json">{"total":217,"updated":"2026-12-03","categories":[{"emoji":"🤖","name":"AI Agent 与智能体应用","count":"47","summary":"真正在做事的东西 —— 工作流、Agent 循环、Skills 生态","id":"cat-ai-agent","repos":[{"stars":1952,"desc":"为 AI 智能体设计的 3D 建模引擎和 MCP 服务器","url":"https://github.com/wrong-nebula/forma","lang":"Rust","pushed":"2026-12-03","auto":true,"at":"2026-12-03","status":"active","full":"wrong-nebula/forma"},{"at":"2026-11-25","status":"active","full":"obra/superpowers","pushed":"2026-11-28","auto":true,"url":"https://github.com/obra/superpowers","lang":"Shell","stars":331679,"desc":"用于智能体技能和开发流程的框架。"},{"desc":"为 AI 智能体提供统一数据抓取和搜索 API。","stars":215672,"lang":"TypeScript","url":"https://github.com/firecrawl/firecrawl","pushed":"2026-12-02","auto":true,"at":"2026-11-25","status":"active","full":"firecrawl/firecrawl"},{"auto":true,"pushed":"2026-11-17","full":"Ssbullock/pcb-layout-llm","status":"active","at":"2026-11-25","stars":166,"desc":"用于 KiCad PCB 布局规划的微调大模型智能体","lang":"Python","url":"https://github.com/Ssbullock/pcb-layout-llm"},{"status":"active","full":"LuYanFCP/dsh-kicad","at":"2026-11-15","pushed":"2026-11-10","auto":true,"url":"https://github.com/LuYanFCP/dsh-kicad","lang":"Python","stars":26,"desc":"利用 AI 智能体在 KiCad 中自动设计 PCB 电路板。"},{"lang":"Dart","url":"https://github.com/ccch1mneyyy/dsh-Go","desc":"在手机上运行和遥控 DeepSeek AI 智能体的应用","stars":37197,"full":"ccch1mneyyy/dsh-Go","status":"active","at":"2026-11-11","auto":true,"pushed":"2026-12-03"},{"url":"https://github.com/Ebony-Vinyl/dsh-our-free-model","lang":"JavaScript","desc":"为 dsh 提供免费大模型接入插件","stars":93205,"status":"active","full":"Ebony-Vinyl/dsh-our-free-model","at":"2026-11-09","pushed":"2026-12-03","auto":true},{"at":"2026-10-31","full":"pbakaus/impeccable","status":"active","auto":true,"pushed":"2026-12-03","url":"https://github.com/pbakaus/impeccable","lang":"Rust","desc":"为编码智能体提供设计词汇和审查工具。","stars":121123},{"at":"2026-10-30","full":"OpenMontageInc/OpenMontage","status":"active","auto":true,"pushed":"2026-12-01","url":"https://github.com/OpenMontageInc/OpenMontage","lang":"Python","desc":"AI 智能体驱动的视频制作系统，集成多种生产工具。","stars":85172},{"desc":"照片定位 Skill：靠 OpenStreetMap 几何、高程天际线与卫星影像反推拍摄地","stars":8106,"lang":"Python","url":"https://github.com/Oldcircle/geo-sleuth","pushed":"2026-12-02","auto":false,"at":"2026-10-30","status":"active","full":"Oldcircle/geo-sleuth"},{"full":"MiniMax-AI/mcode-stack","status":"active","at":"2026-10-29","auto":false,"pushed":"2026-11-11","url":"https://github.com/MiniMax-AI/mcode-stack","lang":"JavaScript","stars":754,"desc":"MiniMax Code 团队自己用的工作流与 Skills，开源可直接安装复用"},{"status":"recent","full":"farouqaldori/vibe-notch","at":"2026-10-27","pushed":"2026-04-20","auto":false,"url":"https://github.com/farouqaldori/vibe-notch","lang":"Swift","desc":"macOS 常驻会话管理器，让 Claude Code 有通知但不抢焦点","stars":2533},{"pushed":"2026-11-23","auto":false,"at":"2026-10-21","status":"active","full":"deusyu/harness-engineering","stars":6338,"desc":"Harness Engineering 学习指南：从概念理解到独立实践的深度档案","url":"https://github.com/deusyu/harness-engineering","lang":"JavaScript"},{"at":"2026-10-16","status":"active","full":"Arekejoker/qwen21-nsfw-pose-skill","pushed":"2026-12-03","auto":false,"url":"https://github.com/Arekejoker/qwen21-nsfw-pose-skill","lang":"Python","stars":4839,"desc":"Qwen-Image 2.1 出图 Skill：作者级提示词配方 + NSFW LoRA + 136 组姿势人偶控制"},{"full":"abcwyc/pi-agent-desktop","status":"active","at":"2026-10-15","auto":false,"pushed":"2026-12-02","url":"https://github.com/abcwyc/pi-agent-desktop","lang":"TypeScript","stars":957,"desc":"Pi —— 把 Claude Code 式编码 Agent 体验搬到桌面，无需配置环境"},{"lang":"Python","url":"https://github.com/chengyi-ai/native-subtitle-quote-image","stars":3028,"desc":"保留视频内嵌字幕、精确取帧并生成 3:4 社交长图的 Agent Skill","full":"chengyi-ai/native-subtitle-quote-image","status":"active","at":"2026-10-07","auto":false,"pushed":"2026-11-06"},{"stars":5468,"desc":"个人整理的 Skills 合集（仓库暂无官方简介）","url":"https://github.com/mcncarl/yichen-skills","lang":"Python","auto":false,"pushed":"2026-11-27","at":"2026-08-31","full":"mcncarl/yichen-skills","status":"active"},{"at":"2026-08-09","full":"esengine/DeepSeek-Reasonix","status":"archived","auto":false,"pushed":"2026-11-12","url":"https://github.com/esengine/DeepSeek-Reasonix","lang":"Go","desc":"Go 写的可靠编码 Agent，面向复杂软件工程任务","stars":36040},{"desc":"给 Agent 用的 UI/UX 设计智能 Skill，跨平台产出专业级界面","stars":157807,"url":"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill","lang":"Python","auto":false,"pushed":"2026-12-03","at":"2026-06-21","full":"nextlevelbuilder/ui-ux-pro-max-skill","status":"active"},{"pushed":"2026-12-01","auto":false,"at":"2026-05-31","status":"active","full":"yan-labs/serenity-aleabitoreddit","desc":"可安装的推文归档 + AI 语义供应链 Skill，一条命令 npx 装到本地","stars":486,"lang":"Python","url":"https://github.com/yan-labs/serenity-aleabitoreddit"},{"auto":false,"pushed":"2026-12-03","at":"2026-05-25","full":"fathah/hermes-desktop","status":"active","desc":"Hermes Agent 的桌面伴侣客户端","stars":14672,"lang":"TypeScript","url":"https://github.com/fathah/hermes-desktop"},{"stars":172844,"desc":"一整套「AI 数字 Agency」角色库：前端专家、社区运营、创意注入、现实检验等","url":"https://github.com/msitarzewski/agency-agents","lang":"Shell","auto":false,"pushed":"2026-12-03","at":"2026-05-16","full":"msitarzewski/agency-agents","status":"active"},{"desc":"跨平台桌面端 AI 助手，一键切换 Claude Code、Codex、OpenCode、OpenClaw 等","stars":158851,"lang":"Rust","url":"https://github.com/farion1231/cc-switch","auto":false,"pushed":"2026-12-03","at":"2026-05-03","full":"farion1231/cc-switch","status":"active"},{"pushed":"2026-06-16","auto":false,"at":"2026-03-31","status":"recent","full":"drona23/claude-token-efficient","stars":6237,"desc":"单个 CLAUDE.md 配置，让 Claude 输出更简洁，显著降低 token 消耗","url":"https://github.com/drona23/claude-token-efficient","lang":"Python"},{"stars":5218,"desc":"让 OpenClaw 复用主流模型而无需自备 API Token 的方案","url":"https://github.com/linuxhsj/openclaw-zero-token","lang":"TypeScript","pushed":"2026-09-24","auto":false,"at":"2026-03-30","status":"active","full":"linuxhsj/openclaw-zero-token"},{"desc":"新闻聚合 + AI 评分 + 交易信号 + 实时更新的 MCP 服务","stars":2447,"url":"https://github.com/6551Team/opennews-mcp","lang":"Python","pushed":"2026-09-14","auto":false,"at":"2026-03-19","status":"active","full":"6551Team/opennews-mcp"},{"lang":"Python","url":"https://github.com/Lawliet-ai/openclaw-skills-Lawliet","desc":"高质量 OpenClaw Skills 合集，专门收集「高主动性」工作流","stars":12,"full":"Lawliet-ai/openclaw-skills-Lawliet","status":"recent","at":"2026-03-17","auto":false,"pushed":"2026-03-20"},{"desc":"字节开源长周期 SuperAgent 框架：研究、编码、创作，沙箱 + 记忆 + 工具 + 子 Agent","stars":86085,"url":"https://github.com/bytedance/deer-flow","lang":"Python","auto":false,"pushed":"2026-12-03","at":"2026-03-04","full":"bytedance/deer-flow","status":"active"},{"stars":9570,"desc":"OpenClaw 生态的 Skill 与插件注册中心","lang":"TypeScript","url":"https://github.com/openclaw/clawhub","auto":false,"pushed":"2026-12-03","at":"2026-03-04","full":"openclaw/clawhub","status":"active"},{"url":"https://github.com/puzhen-ryan/xhs-toolkit","lang":"JavaScript","stars":25,"desc":"面向 Agent 的小红书发帖与运营工具，同时提供配套 Skills","at":"2026-02-26","status":"recent","full":"puzhen-ryan/xhs-toolkit","pushed":"2026-02-27","auto":false},{"auto":false,"pushed":"2026-03-03","full":"HKUDS/ClawWork","status":"recent","at":"2026-02-25","desc":"把 OpenClaw 当 AI 同事用的实战项目（作者称 11 小时赚到 15K 美元）","stars":8570,"lang":"Python","url":"https://github.com/HKUDS/ClawWork"},{"auto":false,"pushed":"2026-12-03","full":"ZekerTop/ai-cli-complete-notify","status":"active","at":"2026-02-04","desc":"Claude Code / Codex / Gemini CLI 任务完成提醒，支持飞书、钉钉、Telegram 等多通道推送","stars":437,"url":"https://github.com/ZekerTop/ai-cli-complete-notify","lang":"JavaScript"},{"full":"hellangleZ/Raffaello","status":"recent","at":"2026-02-04","auto":false,"pushed":"2026-02-01","url":"https://github.com/hellangleZ/Raffaello","lang":"Shell","stars":68,"desc":"PRD 并行执行引擎，Ralph 的「更冷静更快」的孪生兄弟"},{"desc":"自治循环 Agent：反复读取 PRD 清单，直到所有条目被逐项完成","stars":22396,"url":"https://github.com/snarktank/ralph","lang":"TypeScript","pushed":"2026-02-02","auto":false,"at":"2026-01-28","status":"recent","full":"snarktank/ralph"},{"stars":395596,"desc":"主打「真干活」的个人 AI 助手，跨系统跨平台的自托管 Agent","url":"https://github.com/openclaw/openclaw","lang":"TypeScript","auto":false,"pushed":"2026-12-03","full":"openclaw/openclaw","status":"active","at":"2026-01-26"},{"status":"active","full":"666ghj/MiroFish","at":"2025-12-25","pushed":"2026-10-16","auto":false,"lang":"Python","url":"https://github.com/666ghj/MiroFish","stars":87445,"desc":"简洁通用的群体智能引擎，用多 Agent 模拟推演做任何预测，含金融预测应用"},{"desc":"AI 智能小说创作助手，帮你把故事点子写成完整稿件","stars":3381,"lang":"Python","url":"https://github.com/xiamuceer-j/MuMuAINovel","pushed":"2026-11-13","auto":false,"at":"2025-11-27","status":"active","full":"xiamuceer-j/MuMuAINovel"},{"stars":1193,"desc":"半结构化 Agent 框架，工作流随Agent 发现的任务自动生长，而非预先编排","lang":"Python","url":"https://github.com/Ido-Levi/Hephaestus","auto":false,"pushed":"2025-12-01","full":"Ido-Levi/Hephaestus","status":"dormant","at":"2025-10-31"},{"desc":"月之暗面官方 Kimi 命令行客户端（已归档，请改用 kimi-code）","stars":11388,"lang":"Python","url":"https://github.com/MoonshotAI/kimi-cli","pushed":"2026-09-22","auto":false,"at":"2025-10-27","status":"archived","full":"MoonshotAI/kimi-cli"},{"url":"https://github.com/lobehub/lobehub","lang":"TypeScript","stars":86387,"desc":"AI 团队的「调度台」：管理、定时、汇报你的多个 Agent","at":"2025-10-14","full":"lobehub/lobehub","status":"active","auto":false,"pushed":"2026-12-03"},{"auto":false,"pushed":"2026-06-24","at":"2025-10-12","full":"Zie619/n8n-workflows","status":"recent","desc":"n8n 全网工作流收集合集，含从官网与社区搜集的可导入 JSON","stars":57364,"lang":"Python","url":"https://github.com/Zie619/n8n-workflows"},{"status":"archived","full":"FlowiseAI/Flowise","at":"2025-10-12","pushed":"2026-08-13","auto":false,"lang":"TypeScript","url":"https://github.com/FlowiseAI/Flowise","stars":55608,"desc":"拖拽式搭建 AI Agent 与对话机器人，可视化编排 LLM 流程"},{"lang":"Python","url":"https://github.com/google-gemini/computer-use-preview","desc":"Google 官方 Computer Use 预览版，让模型像人一样操作电脑界面","stars":3314,"at":"2025-10-12","full":"google-gemini/computer-use-preview","status":"recent","auto":false,"pushed":"2026-07-28"},{"auto":false,"pushed":"2025-08-01","full":"wassupjay/n8n-free-templates","status":"dormant","at":"2025-07-26","desc":"200+ 开箱即用的 n8n 工作流模板，含向量库、Embedding、LLM 组合","stars":6262,"url":"https://github.com/wassupjay/n8n-free-templates","lang":"未标注"},{"desc":"开源版 Perplexity，带实时引用与流式回答，数据由 Firecrawl 供给","stars":1980,"lang":"TypeScript","url":"https://github.com/firecrawl/fireplexity","pushed":"2025-08-22","auto":false,"status":"dormant","full":"firecrawl/fireplexity","at":"2025-06-29"},{"url":"https://github.com/minhalvp/android-mcp-server","lang":"Python","stars":817,"desc":"通过 adb 控制安卓设备的 MCP Server，让 Agent 直接操作手机","status":"active","full":"minhalvp/android-mcp-server","at":"2025-04-12","pushed":"2026-12-02","auto":false},{"at":"2025-04-07","full":"n8n-io/n8n","status":"active","auto":false,"pushed":"2026-12-03","lang":"TypeScript","url":"https://github.com/n8n-io/n8n","desc":"可视化搭建 AI 工作流的自托管平台，400+ 集成，可写自定义代码节点","stars":212934}]},{"id":"cat-ai-infra","repos":[{"desc":"用于生成芯片架构和数据流等可视化图像的AI工具","stars":69,"url":"https://github.com/du-du-wang/silicon-canvas","lang":"Python","pushed":"2026-11-22","auto":true,"at":"2026-11-10","status":"active","full":"du-du-wang/silicon-canvas"},{"stars":75005,"desc":"2 小时从零训练一个 6400 万参数 LLM 的极简教学项目","lang":"Python","url":"https://github.com/jingyaogong/minimind","pushed":"2026-11-26","auto":false,"at":"2026-09-06","status":"active","full":"jingyaogong/minimind"},{"auto":false,"pushed":"2026-11-28","at":"2026-08-19","full":"deepseek-ai/deepseek-harness","status":"active","stars":290355,"desc":"DeepSeek 官方 Agent Harness，核心设计是「一切皆插件」","lang":"TypeScript","url":"https://github.com/deepseek-ai/deepseek-harness"},{"auto":false,"pushed":"2026-12-02","full":"QuantumNous/new-api","status":"active","at":"2026-02-04","stars":52938,"desc":"统一大模型网关：把各家 LLM 转成 OpenAI / Claude / Gemini 兼容接口","url":"https://github.com/QuantumNous/new-api","lang":"Go"},{"url":"https://github.com/songquanpeng/one-api","lang":"JavaScript","desc":"老牌 LLM API 管理分发系统，支持十几家国内主流模型统一适配","stars":37509,"full":"songquanpeng/one-api","status":"recent","at":"2026-02-04","auto":false,"pushed":"2026-01-09"},{"auto":false,"pushed":"2026-02-15","at":"2025-07-28","full":"knownsec/aipyapp","status":"recent","stars":4029,"desc":"Python 与 AI 双向互操作的应用合集，涵盖「AI 用 Python」与「Python 驱动 AI」","url":"https://github.com/knownsec/aipyapp","lang":"HTML"},{"at":"2025-07-02","full":"datawhalechina/self-llm","status":"active","auto":false,"pushed":"2026-11-17","lang":"Jupyter Notebook","url":"https://github.com/datawhalechina/self-llm","desc":"《开源大模型食用指南》：Linux 下微调与部署国内外 LLM / 多模态模型","stars":32919},{"lang":"C++","url":"https://github.com/Xtra-Computing/ThunderGP","desc":"面向 FPGA 的 HLS 图计算框架，做超大规模图算法硬件加速","stars":152,"at":"2024-03-25","full":"Xtra-Computing/ThunderGP","status":"stale","auto":false,"pushed":"2022-10-11"},{"auto":false,"pushed":"2024-07-03","full":"PaddlePaddle/PaddleGAN","status":"stale","at":"2023-11-01","stars":8038,"desc":"百度飞桨 GAN 库，含老照片修复、Wav2Lip 换口型、超分、人脸编辑等大量应用","url":"https://github.com/PaddlePaddle/PaddleGAN","lang":"Python"},{"stars":51,"desc":"用插帧 DAIN + 上色 DeOldify + 超分 EDVR 三个模型修复老视频的实践 Notebook","url":"https://github.com/XianrenYty/OldVideoRepair_PaddleGAN","lang":"Jupyter Notebook","auto":false,"pushed":"2021-04-19","at":"2023-11-01","full":"XianrenYty/OldVideoRepair_PaddleGAN","status":"stale"},{"pushed":"2018-11-21","auto":false,"status":"archived","full":"yahoo/open_nsfw","at":"2020-01-21","desc":"基于 Caffe 深度神经网络的 NSFW 图像分类模型，Yahoo 开源","stars":6020,"lang":"Python","url":"https://github.com/yahoo/open_nsfw"}],"count":"11","summary":"模型本身的训练、推理与 API 接入层","name":"大模型训练、推理与基础设施","emoji":"🧠"},{"repos":[{"full":"suoha888/Trader-Archives","status":"active","at":"2026-11-28","auto":true,"pushed":"2026-12-03","url":"https://github.com/suoha888/Trader-Archives","lang":"HTML","desc":"收录顶级交易员推特内容与交易数据湖。","stars":742},{"pushed":"2026-12-02","auto":true,"at":"2026-09-07","status":"active","full":"Hithink-Tech-Org/Financial-API","desc":"提供A股实时及历史行情等金融数据API服务","stars":4782,"lang":"HTML","url":"https://github.com/Hithink-Tech-Org/Financial-API"},{"pushed":"2026-07-10","auto":false,"at":"2026-09-01","status":"recent","full":"sngyai/Sequoia-X","desc":"A 股自动选股系统，多种技术形态扫描，收盘后自动跑并推送飞书","stars":8991,"lang":"Python","url":"https://github.com/sngyai/Sequoia-X"},{"lang":"未标注","url":"https://github.com/jcdreamjc/wudao-ashare","stars":6,"desc":"悟道 A 股数据套件：26 个实时 API，专为 AI Agent 设计","at":"2026-08-27","status":"recent","full":"jcdreamjc/wudao-ashare","pushed":"2026-03-24","auto":false},{"at":"2026-08-25","status":"recent","full":"Benboerba620/Benboerba620","pushed":"2026-07-05","auto":false,"url":"https://github.com/Benboerba620/Benboerba620","lang":"未标注","desc":"零代码 × AI 投研 × 个人知识库的一体化投资研究工具包","stars":39},{"status":"active","full":"ccxt/ccxt","at":"2026-08-15","pushed":"2026-12-03","auto":false,"lang":"Python","url":"https://github.com/ccxt/ccxt","stars":45072,"desc":"统一加密货币交易 API，100+ 交易所与预测市场，多语言支持"},{"desc":"从雅虎财经抓取行情数据的事实标准库","stars":26079,"lang":"Python","url":"https://github.com/ranaroussi/yfinance","auto":false,"pushed":"2026-12-01","at":"2026-08-15","full":"ranaroussi/yfinance","status":"active"},{"at":"2026-08-15","full":"Micro-sheep/efinance","status":"recent","auto":false,"pushed":"2026-07-17","url":"https://github.com/Micro-sheep/efinance","lang":"Python","desc":"快速获取基金、股票、债券、期货数据的 Python 库，附回测与量化工具","stars":4197},{"lang":"Python","url":"https://github.com/simonlin1212/a-stock-data","desc":"A 股全栈数据工具包：行情、研报、信号、资金面、财务，15 层 87 端点免 Key","stars":12215,"at":"2026-07-26","full":"simonlin1212/a-stock-data","status":"active","auto":false,"pushed":"2026-11-28"},{"lang":"Python","url":"https://github.com/pythonstock/stock","desc":"Python 开发的股票系统，完整业务流实践项目","stars":7893,"status":"recent","full":"pythonstock/stock","at":"2026-07-19","pushed":"2026-05-07","auto":false},{"lang":"C++","url":"https://github.com/Fincept-Corporation/FinceptTerminal","desc":"对标彭博终端的金融终端，集成行情分析、投资研究与经济数据","stars":34472,"status":"active","full":"Fincept-Corporation/FinceptTerminal","at":"2026-07-05","pushed":"2026-11-19","auto":false},{"auto":false,"pushed":"2026-12-03","full":"xbtlin/ai-berkshire","status":"active","at":"2026-07-05","stars":17333,"desc":"AI 时代的伯克希尔：巴菲特、芒格、段永平、李录四大师方法论 + 多 Agent 并行研究","url":"https://github.com/xbtlin/ai-berkshire","lang":"HTML"},{"lang":"Python","url":"https://github.com/wbh604/UZI-Skill","stars":7768,"desc":"游资「UZI」Skills：22 维数据 × 180 条量化规则 × 17 种机构分析法，A/H/美股通吃","at":"2026-06-12","status":"active","full":"wbh604/UZI-Skill","pushed":"2026-11-23","auto":false},{"stars":64956,"desc":"多 Agent 模拟一支 AI 对冲基金：基本面、技术面、风险、看多看空各自成角色","url":"https://github.com/virattt/ai-hedge-fund","lang":"Python","pushed":"2026-11-09","auto":false,"at":"2026-05-28","status":"active","full":"virattt/ai-hedge-fund"},{"stars":2491,"desc":"A 股投资 Agent 项目（仓库暂无官方简介）","lang":"Python","url":"https://github.com/24mlight/A_Share_investment_Agent","auto":false,"pushed":"2026-05-26","full":"24mlight/A_Share_investment_Agent","status":"recent","at":"2026-05-28"},{"auto":false,"pushed":"2026-11-27","at":"2026-03-29","full":"wensongz/stock-portfolio-manager","status":"active","stars":79,"desc":"个人自用的股票投资组合管理器，Rust 编写","url":"https://github.com/wensongz/stock-portfolio-manager","lang":"Rust"},{"at":"2026-03-15","full":"waditu/tushare","status":"stale","auto":false,"pushed":"2024-03-13","url":"https://github.com/waditu/tushare","lang":"Python","desc":"A股历史行情与财务数据爬取工具，国内量化数据基建常用","stars":15511},{"pushed":"2026-11-08","auto":false,"at":"2026-03-15","status":"active","full":"waditu/czsc","stars":6675,"desc":"缠中说禅（缠论）技术分析工具，Rust 编写，覆盖股票与期货","url":"https://github.com/waditu/czsc","lang":"Rust"},{"at":"2026-01-23","full":"ZhuLinsen/daily_stock_analysis","status":"active","auto":false,"pushed":"2026-12-02","lang":"Python","url":"https://github.com/ZhuLinsen/daily_stock_analysis","stars":75774,"desc":"LLM 驱动的多市场股票分析：多源行情 + 实时新闻 + 决策看板 + 自动推送"},{"status":"stale","full":"mementum/backtrader","at":"2025-09-02","pushed":"2024-08-19","auto":false,"url":"https://github.com/mementum/backtrader","lang":"Python","desc":"Python 回测库的事实标准，交易策略的历史表现验证用它","stars":23854},{"stars":2310,"desc":"Backtrader 中文教程笔记，系统讲清策略构建、数据结构、回测与可视化","url":"https://github.com/jrothschild33/learn_backtrader","lang":"Python","auto":false,"pushed":"2021-10-21","full":"jrothschild33/learn_backtrader","status":"stale","at":"2025-09-02"}],"name":"金融量化与投资研究","emoji":"📈","summary":"A股、加密货币与量化投研的全部工具箱","count":"21","id":"cat-finance"},{"repos":[{"at":"2026-11-20","status":"active","full":"heartleo/zlib","pushed":"2026-12-03","auto":true,"lang":"Go","url":"https://github.com/heartleo/zlib","desc":"Z-Library 电子书搜索下载及推送工具","stars":5032},{"pushed":"2026-01-13","auto":false,"at":"2026-10-23","status":"recent","full":"jbiaojerry/ebook-treasure-chest","stars":24916,"desc":"电子书下载宝库：汇总帆书、微信读书、京东读书等多平台电子书资源","lang":"Python","url":"https://github.com/jbiaojerry/ebook-treasure-chest"},{"stars":8925,"desc":"用本地 TTS（Kokoro）把 EPUB 电子书一键生成有声书","lang":"Python","url":"https://github.com/santinic/audiblez","auto":false,"pushed":"2026-02-27","full":"santinic/audiblez","status":"recent","at":"2026-08-07"},{"url":"https://github.com/xincmm/sageread","lang":"TypeScript","desc":"AI 辅助阅读器，三栏布局让笔记、阅读、AI 对话同屏，适合深度阅读","stars":786,"at":"2025-11-28","full":"xincmm/sageread","status":"dormant","auto":false,"pushed":"2025-10-11"},{"stars":12228,"desc":"高性能跨平台阅读服务器，一站式管理小说与漫画书库（含 CBZ）","lang":"C#","url":"https://github.com/Kareadita/Kavita","auto":false,"pushed":"2026-12-03","at":"2025-07-22","full":"Kareadita/Kavita","status":"active"},{"full":"baturyilmaz/wordpecker-app","status":"dormant","at":"2025-07-20","auto":false,"pushed":"2025-08-08","url":"https://github.com/baturyilmaz/wordpecker-app","lang":"TypeScript","stars":2304,"desc":"把 Duolingo 式课程与自己的生词表结合，支持从书籍里直接摘词加入"},{"stars":26843,"desc":"个人收藏书单仓库（作者以大量空白字符排版，纯清单项目）","lang":"未标注","url":"https://github.com/Dujltqzv/Some-Many-Books","auto":false,"pushed":"2026-06-18","at":"2025-07-05","full":"Dujltqzv/Some-Many-Books","status":"recent"},{"stars":29069,"desc":"现代电子书管理与阅读器，支持 Win/Mac/Linux/Android/iOS/Web 多端同步备份","url":"https://github.com/koodo-reader/koodo-reader","lang":"JavaScript","auto":false,"pushed":"2026-12-02","at":"2025-05-16","full":"koodo-reader/koodo-reader","status":"active"},{"stars":28,"desc":"C# 重写的 EPUB 本地化客户端，借繁化姬等第三方服务做繁简转换与翻译","lang":"C#","url":"https://github.com/MeowSalty/LocalizeEpub_For_Windows","pushed":"2022-02-25","auto":false,"status":"stale","full":"MeowSalty/LocalizeEpub_For_Windows","at":"2025-05-16"},{"pushed":"2026-12-01","auto":false,"at":"2025-04-19","status":"active","full":"oomol-lab/pdf-craft","stars":6840,"desc":"PDF 转其他格式的工具包，专注扫描书籍的结构化处理","url":"https://github.com/oomol-lab/pdf-craft","lang":"Python"},{"url":"https://github.com/readest/readest","lang":"TypeScript","desc":"跨平台现代电子书阅读器，接Calibre 库，支持插件与书库同步","stars":26925,"at":"2025-03-19","status":"active","full":"readest/readest","pushed":"2026-12-03","auto":false},{"auto":false,"pushed":"2026-10-17","at":"2024-08-17","full":"Anxcye/anx-reader","status":"active","stars":9338,"desc":"AI 能力突出的电子书阅读器，支持多种格式，主打更聪明的沉浸阅读","url":"https://github.com/Anxcye/anx-reader","lang":"Dart"}],"id":"cat-reading","summary":"电子书阅读器、书库管理与本地化","count":"12","name":"电子书与阅读器","emoji":"📖"},{"count":"7","summary":"信息获取：订阅源、热点聚合与舆情监控","name":"RSS、资讯与舆情监控","emoji":"📰","id":"cat-rss-news","repos":[{"status":"active","full":"flaresocialapp/Flare","at":"2026-07-25","pushed":"2026-12-01","auto":true,"lang":"Kotlin","url":"https://github.com/flaresocialapp/Flare","stars":1811,"desc":"多平台社交和RSS聚合阅读应用"},{"status":"active","full":"newsnext/newsnow","at":"2026-05-18","pushed":"2026-11-27","auto":false,"url":"https://github.com/newsnext/newsnow","lang":"TypeScript","stars":22647,"desc":"极简风格的实时热点聚合阅读器，一屏看完今日要闻"},{"lang":"JavaScript","url":"https://github.com/zarazhangrui/follow-builders","desc":"AI 创作者速报：监控 X 与 YouTube 播客上的顶级 AI builder 并二次创作摘要","stars":7202,"at":"2026-03-22","full":"zarazhangrui/follow-builders","status":"active","auto":false,"pushed":"2026-12-03"},{"desc":"更优雅的公众号订阅方案：私有化部署，基于微信读书生成公众号 RSS","stars":9616,"lang":"TypeScript","url":"https://github.com/cooderl/wewe-rss","auto":false,"pushed":"2026-03-20","full":"cooderl/wewe-rss","status":"archived","at":"2025-10-03"},{"lang":"TypeScript","url":"https://github.com/DIYgod/RSSHub","desc":"万物皆可 RSS，把微博、B站、豆瓣、Instagram 等全网内容变成订阅源","stars":47507,"full":"DIYgod/RSSHub","status":"active","at":"2025-09-29","auto":false,"pushed":"2026-12-03"},{"stars":64051,"desc":"AI 舆情与热点监控，多平台聚合 + RSS 订阅 + 关键词智能推送","url":"https://github.com/sansan0/TrendRadar","lang":"TypeScript","auto":false,"pushed":"2026-11-29","at":"2025-09-01","full":"sansan0/TrendRadar","status":"active"},{"pushed":"2026-12-02","auto":false,"status":"active","full":"RSSNext/Folo","at":"2024-11-23","desc":"AI 驱动的 RSS 阅读器，界面干净，支持 RSSHub 生态","stars":39413,"url":"https://github.com/RSSNext/Folo","lang":"TypeScript"}]},{"repos":[{"desc":"抓取B站、抖音等平台创作者数据的AI工作流","stars":108,"url":"https://github.com/dragon-hh/ai-boshu-crawler","lang":"Python","pushed":"2026-08-11","auto":true,"status":"recent","full":"dragon-hh/ai-boshu-crawler","at":"2026-11-30"},{"auto":true,"pushed":"2026-12-03","full":"D4Vinci/Scrapling","status":"active","at":"2026-11-28","desc":"支持全流程的网页爬取与数据抓取框架。","stars":107746,"lang":"Python","url":"https://github.com/D4Vinci/Scrapling"},{"lang":"Rust","url":"https://github.com/h4ckf0r0day/obscura","desc":"面向 AI Agent 的无头浏览器，带反检测能力，兼顾网页抓取","stars":38710,"at":"2026-05-16","status":"active","full":"h4ckf0r0day/obscura","pushed":"2026-12-03","auto":false},{"url":"https://github.com/unclecode/crawl4ai","lang":"Python","stars":88420,"desc":"开源爬虫，把任意网站转成干净的 LLM 友好 Markdown","at":"2025-12-03","status":"active","full":"unclecode/crawl4ai","pushed":"2026-11-30","auto":false},{"desc":"Apify 出品的 Node.js 爬虫与浏览器自动化库，专为 AI/LLM 数据管道设计","stars":26650,"url":"https://github.com/apify/crawlee","lang":"TypeScript","pushed":"2026-12-03","auto":false,"at":"2025-11-30","status":"active","full":"apify/crawlee"},{"at":"2025-10-12","full":"browserbase/stagehand","status":"active","auto":false,"pushed":"2026-12-02","url":"https://github.com/browserbase/stagehand","lang":"TypeScript","stars":26234,"desc":"浏览器数据提取与交互 SDK，官方推荐与 Claude Code、Codex 搭配使用"}],"id":"cat-crawl-browser","summary":"给 Agent 喂数据的抓取与浏览器自动化","count":"6","emoji":"🕷️","name":"爬虫与浏览器自动化"},{"emoji":"🛠️","name":"实用工具与效率软件","summary":"日常真正会打开的小工具","count":"23","id":"cat-tools","repos":[{"at":"2026-11-12","status":"active","full":"Ryder191/haloflux","pushed":"2026-11-22","auto":true,"lang":"JavaScript","url":"https://github.com/Ryder191/haloflux","stars":902,"desc":"节拍驱动的科幻光环可视化动态壁纸。"},{"pushed":"2026-12-03","auto":true,"status":"active","full":"bilawalsidhu/gods-eye-view","at":"2026-11-11","desc":"在浏览器中实时模拟间谍卫星并展示空间情报。","stars":67908,"url":"https://github.com/bilawalsidhu/gods-eye-view","lang":"JavaScript"},{"auto":true,"pushed":"2026-12-02","at":"2026-11-02","full":"JiaFeiMiao-K-Cat/DiscImageStudio","status":"active","stars":11254,"desc":"用于处理和管理光盘镜像文件的软件","url":"https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio","lang":"C#"},{"stars":2069,"desc":"姿态与衣装双图鉴：288 组人体姿态 × 5 视角，加 1400+ 套无人物衣装，中英日三语","lang":"JavaScript","url":"https://github.com/HRuiCcc/RuiC-PoseAtlas","auto":false,"pushed":"2026-11-01","full":"HRuiCcc/RuiC-PoseAtlas","status":"active","at":"2026-10-30"},{"pushed":"2026-03-29","auto":false,"status":"recent","full":"iawia002/lux","at":"2026-10-08","stars":31869,"desc":"Go 编写的高效视频下载库与命令行工具","url":"https://github.com/iawia002/lux","lang":"Go"},{"auto":false,"pushed":"2026-09-18","at":"2026-09-11","full":"sumimakito/Mac-Duo","status":"active","desc":"在 MacBook 上复刻 iPhone「灵动岛」Duo 效果的小工具","stars":1242,"lang":"Swift","url":"https://github.com/sumimakito/Mac-Duo"},{"status":"active","full":"galaxy-s10/billd-desk","at":"2026-09-07","pushed":"2026-11-22","auto":false,"url":"https://github.com/galaxy-s10/billd-desk","lang":"TypeScript","desc":"基于 Vue3 + WebRTC 的远程桌面与游戏串流，自建可控","stars":9801},{"at":"2026-08-19","status":"active","full":"reactive-resume/reactive-resume","pushed":"2026-12-01","auto":false,"lang":"TypeScript","url":"https://github.com/reactive-resume/reactive-resume","stars":46322,"desc":"隐私优先的开源简历生成器，可定制、可移植、免费"},{"desc":"重新定义开源下载体验的下载管理器","stars":11824,"lang":"TypeScript","url":"https://github.com/AnInsomniacy/rayburst","pushed":"2026-11-30","auto":false,"at":"2026-04-16","status":"active","full":"AnInsomniacy/rayburst"},{"url":"https://github.com/Devolutions/UniGetUI","lang":"C#","desc":"包管理器的图形前端，统一管理 winget、choco、scoop 等各家包管理器","stars":27424,"at":"2026-02-10","status":"active","full":"Devolutions/UniGetUI","pushed":"2026-12-03","auto":false},{"status":"active","full":"eythaann/Seelen-UI","at":"2026-02-03","pushed":"2026-12-03","auto":false,"lang":"Rust","url":"https://github.com/eythaann/Seelen-UI","stars":18776,"desc":"高度可定制的 Windows 10/11 桌面环境：启动器、Dock、Finder 一体化"},{"url":"https://github.com/x1ao4/douban-api","lang":"JavaScript","stars":34,"desc":"基于豆瓣移动端 API 的影视榜单接口服务","full":"x1ao4/douban-api","status":"recent","at":"2026-01-13","auto":false,"pushed":"2026-01-10"},{"auto":false,"pushed":"2026-12-03","full":"microsoft/markitdown","status":"active","at":"2025-11-24","desc":"微软官方工具：把各类文件与 Office 文档统一转成 Markdown","stars":199554,"lang":"Python","url":"https://github.com/microsoft/markitdown"},{"at":"2025-09-27","full":"ImranR98/Obtainium","status":"active","auto":false,"pushed":"2026-11-23","url":"https://github.com/ImranR98/Obtainium","lang":"Dart","stars":22211,"desc":"直接从项目源站拉取 APK 更新，绕开应用商店版本滞后"},{"stars":47185,"desc":"Windows 桌面悬浮窗，显示网速、CPU、内存，支持任务栏显示与换肤","url":"https://github.com/zhongyang219/TrafficMonitor","lang":"C++","auto":false,"pushed":"2026-09-27","full":"zhongyang219/TrafficMonitor","status":"active","at":"2025-09-17"},{"desc":"C++ + WebView2 的 Live2D 桌面宠物","stars":110,"lang":"C++","url":"https://github.com/Xinrea/JPet","pushed":"2026-10-25","auto":false,"at":"2025-09-11","status":"active","full":"Xinrea/JPet"},{"desc":"夸克网盘自动化：签到、自动转存、命名整理、推送提醒、刷新媒体库","stars":3145,"url":"https://github.com/Cp0204/quark-auto-save","lang":"Python","pushed":"2026-07-09","auto":false,"status":"recent","full":"Cp0204/quark-auto-save","at":"2025-08-11"},{"at":"2025-07-23","status":"active","full":"Usagi-org/ai-goofish-monitor","pushed":"2026-12-01","auto":false,"lang":"Python","url":"https://github.com/Usagi-org/ai-goofish-monitor","stars":21472,"desc":"基于 Playwright + AI 的闲鱼多任务实时监控与筛选系统，带后台管理 UI"},{"at":"2025-07-05","status":"recent","full":"xiaobaigroup/ClashBox","pushed":"2026-08-15","auto":false,"url":"https://github.com/xiaobaigroup/ClashBox","lang":"未标注","desc":"HarmonyOS NEXT 上的代理客户端，ArkTS + ArkUI 实现","stars":4963},{"desc":"开源自托管的个人 AI 笔记，强调隐私，数据留在本地","stars":11276,"url":"https://github.com/blinkospace/blinko","lang":"TypeScript","auto":false,"pushed":"2026-11-26","full":"blinkospace/blinko","status":"active","at":"2025-07-04"},{"auto":false,"pushed":"2026-11-25","full":"wanglin2/mind-map","status":"active","at":"2025-03-23","stars":13141,"desc":"SimpleMindMap 思维导图，交互简洁、功能扎实的开源导图工具","lang":"JavaScript","url":"https://github.com/wanglin2/mind-map"},{"url":"https://github.com/easychen/LazyBoardExt","lang":"JavaScript","stars":53,"desc":"Chrome 扩展机器人：定时采集数据并推送到指定接口","status":"stale","full":"easychen/LazyBoardExt","at":"2022-01-28","pushed":"2022-02-10","auto":false},{"url":"https://github.com/xinyueyongliang/FileRcovery","lang":"未标注","stars":20,"desc":"实现了三种文件系统的数据恢复工具，偏底层实践","full":"xinyueyongliang/FileRcovery","status":"stale","at":"2020-11-30","auto":false,"pushed":"2019-06-19"}]},{"id":"cat-mobile","repos":[{"at":"2026-07-28","full":"SangLuoCN/OneStep4","status":"recent","auto":false,"pushed":"2026-08-11","url":"https://github.com/SangLuoCN/OneStep4","lang":"Java","stars":445,"desc":"小项目，仓库信息仅标注 Designed By SangLuo"},{"stars":468,"desc":"让原版 Smartisan Launcher 在当代安卓上重新跑起来，还原简洁克制的美学","lang":"Smali","url":"https://github.com/RANH-F/Smartisan-original-launcher","pushed":"2026-11-22","auto":false,"status":"active","full":"RANH-F/Smartisan-original-launcher","at":"2026-07-16"},{"stars":235,"desc":"老罗 Smartisan BigBang 输入法的社区重制版","lang":"Kotlin","url":"https://github.com/CashewTeam/BigBang_NovaText","pushed":"2026-08-07","auto":false,"at":"2026-07-07","status":"recent","full":"CashewTeam/BigBang_NovaText"},{"stars":161,"desc":"Jetpack Compose 悬浮标签栏，仿 iOS 26 Liquid Glass 效果","url":"https://github.com/elyesmansour/compose-floating-tab-bar","lang":"Kotlin","pushed":"2026-06-07","auto":false,"at":"2026-01-17","status":"recent","full":"elyesmansour/compose-floating-tab-bar"},{"url":"https://github.com/TelegramMessenger/Telegram-Android","lang":"Java","stars":30512,"desc":"Telegram 安卓客户端的开源代码","full":"TelegramMessenger/Telegram-Android","status":"active","at":"2026-01-12","auto":true,"pushed":"2026-12-03"},{"stars":1341,"desc":"Android 图形化自动化工具，把动作模块拼成工作流完成重复点击操作","url":"https://github.com/ChaoMixian/vFlow","lang":"Kotlin","pushed":"2026-08-21","auto":false,"at":"2026-01-10","status":"recent","full":"ChaoMixian/vFlow"},{"lang":"Kotlin","url":"https://github.com/gkd-kit/gkd","desc":"基于无障碍能力的 Android 自动点击应用，支持高级选择器与订阅规则","stars":45786,"at":"2025-09-07","status":"active","full":"gkd-kit/gkd","pushed":"2026-11-13","auto":false},{"pushed":"2026-10-15","auto":false,"status":"active","full":"barry-ran/QtScrcpy","at":"2021-03-04","desc":"基于 Qt 的 Android 实时投屏与控制软件，跨平台","stars":33138,"lang":"C++","url":"https://github.com/barry-ran/QtScrcpy"},{"at":"2020-11-28","status":"stale","full":"Soulghost/InfiniteSpringBoard","pushed":"2019-01-17","auto":false,"url":"https://github.com/Soulghost/InfiniteSpringBoard","lang":"Objective-C++","stars":77,"desc":"锤子科技「无限屏」的 iOS 实现复刻"},{"pushed":"2026-12-01","auto":false,"status":"active","full":"the1812/Bilibili-Evolved","at":"2020-08-04","stars":31284,"desc":"功能强大的哔哩哔哩油猴增强脚本（按移动端增强归类）","lang":"TypeScript","url":"https://github.com/the1812/Bilibili-Evolved"},{"full":"CarGuo/GSYVideoPlayer","status":"active","at":"2019-06-07","auto":false,"pushed":"2026-11-23","lang":"Java","url":"https://github.com/CarGuo/GSYVideoPlayer","desc":"Android 通用视频播放器框架，集成 IJKPlayer、ExoPlayer，支持 16K 分页与弹幕","stars":21537},{"lang":"Dart","url":"https://github.com/CarGuo/gsy_github_app_flutter","stars":15515,"desc":"Flutter 版 GitHub App，功能完整，适合作为 Flutter 学习工程","at":"2019-06-07","full":"CarGuo/gsy_github_app_flutter","status":"active","auto":false,"pushed":"2026-10-25"}],"name":"Android / 移动端开发","emoji":"📱","summary":"安卓与移动端开发，含 Smartisan 情怀项目","count":"12"},{"count":"14","summary":"Jellyfin 家庭媒体、字幕与电视盒子","emoji":"🎬","name":"影音媒体与家庭娱乐","id":"cat-media","repos":[{"lang":"Go","url":"https://github.com/songloft-org/songloft","desc":"插件化的免费音乐服务器，支持无广告播放。","stars":2704,"full":"songloft-org/songloft","status":"active","at":"2026-11-27","auto":true,"pushed":"2026-12-03"},{"desc":"本地优先的视频刮削与媒体库管理器，自托管 + 自带播放器","stars":15592,"url":"https://github.com/peach-mitao/peach","lang":"Python","auto":false,"pushed":"2026-12-03","full":"peach-mitao/peach","status":"active","at":"2026-10-24"},{"at":"2026-02-03","full":"bggRGjQaUbCoE/PiliPlus","status":"active","auto":false,"pushed":"2026-11-14","lang":"Dart","url":"https://github.com/bggRGjQaUbCoE/PiliPlus","stars":21683,"desc":"Flutter 写的第三方 B 站客户端，支持 iOS / 桌面多端"},{"url":"https://github.com/youhunwl/TVAPP","lang":"JavaScript","stars":30102,"desc":"全网安卓电视盒子应用与影视仓接口配置源合集，分类整理并支持自动更新","status":"active","full":"youhunwl/TVAPP","at":"2026-01-29","pushed":"2026-12-03","auto":false},{"at":"2025-07-04","full":"LibreSpark/LibreTV","status":"active","auto":false,"pushed":"2026-11-30","url":"https://github.com/LibreSpark/LibreTV","lang":"TypeScript","stars":26790,"desc":"一分钟搭建的影视站，支持 Docker 部署"},{"at":"2024-11-26","full":"Richasy/Bili.Copilot","status":"active","auto":false,"pushed":"2026-11-29","lang":"GLSL","url":"https://github.com/Richasy/Bili.Copilot","desc":"B 站第三方 Windows 桌面客户端，WinUI 3 + Windows App SDK 原生实现","stars":5218},{"auto":false,"pushed":"2024-06-20","full":"lizongying/my-tv","status":"stale","at":"2024-02-16","desc":"开源电视直播软件，安装即用","stars":31959,"lang":"C","url":"https://github.com/lizongying/my-tv"},{"desc":"简易电视浏览器，方便在机顶盒上收看网页视频","stars":2971,"lang":"Java","url":"https://github.com/Eanya-Tonic/CCTV_Viewer","auto":false,"pushed":"2026-11-22","at":"2024-02-16","full":"Eanya-Tonic/CCTV_Viewer","status":"active"},{"status":"active","full":"awesome-jellyfin/awesome-jellyfin","at":"2023-10-27","pushed":"2026-12-01","auto":false,"url":"https://github.com/awesome-jellyfin/awesome-jellyfin","lang":"Go Template","stars":10039,"desc":"Jellyfin 插件、主题与教程的精选合集"},{"at":"2023-10-27","full":"metatube-community/jellyfin-plugin-metatube","status":"active","auto":false,"pushed":"2026-11-30","url":"https://github.com/metatube-community/jellyfin-plugin-metatube","lang":"C#","desc":"MetaTube 的 Jellyfin/Emby 插件，含自动翻译与人脸识别","stars":4580},{"desc":"自动中文字幕下载，支持 Emby / Jellyfin / Plex / Sonarr / Radarr 等媒体库","stars":3933,"url":"https://github.com/ChineseSubFinder/ChineseSubFinder","lang":"Go","auto":false,"pushed":"2025-01-16","at":"2023-10-27","full":"ChineseSubFinder/ChineseSubFinder","status":"dormant"},{"desc":"Jellyfin 主题插件：色相动态取色，明暗主题随封面变化","stars":1008,"url":"https://github.com/CTalvio/Ultrachromic","lang":"CSS","auto":false,"pushed":"2026-10-02","full":"CTalvio/Ultrachromic","status":"active","at":"2023-10-27"},{"lang":"HTML","url":"https://github.com/jellyfin/jellyfin-plugin-template","desc":"Jellyfin 插件开发官方模板","stars":453,"at":"2023-10-27","full":"jellyfin/jellyfin-plugin-template","status":"active","auto":false,"pushed":"2026-11-11"},{"stars":452,"desc":"Jellyfin/Emby 元数据插件，抓取多个成人站点的信息","url":"https://github.com/DirtyRacer1337/Jellyfin.Plugin.PhoenixAdult","lang":"C#","pushed":"2024-10-29","auto":false,"status":"stale","full":"DirtyRacer1337/Jellyfin.Plugin.PhoenixAdult","at":"2023-10-27"}]},{"count":"19","summary":"硬件、系统与嵌入式，含大量 Smartisan OS 遗产","emoji":"⚙️","name":"硬件、系统与嵌入式","id":"cat-system","repos":[{"stars":711,"desc":"用 Rust 实现的 JIT 编译器","lang":"Rust","url":"https://github.com/makepad/relax","auto":true,"pushed":"2026-12-02","at":"2026-11-13","full":"makepad/relax","status":"active"},{"stars":646,"desc":"装在车把上的圆屏导航终端：ESP32-S3 1.75C AMOLED + iPhone App，手机算路线、圆屏显示路口与速度","lang":"C++","url":"https://github.com/mx3353672833-debug/moto-gps-waveshare","pushed":"2026-11-30","auto":false,"at":"2026-10-09","status":"active","full":"mx3353672833-debug/moto-gps-waveshare"},{"stars":3297,"desc":"开源螃蟹机器人硬件项目","url":"https://github.com/KingKongRobotics/jumper","lang":"Python","pushed":"2026-10-30","auto":false,"at":"2026-10-07","status":"active","full":"KingKongRobotics/jumper"},{"lang":"未标注","url":"https://github.com/CashewTeam/awesome-smartisanOS","stars":63,"desc":"SmartisanOS 相关优质项目、工具、资源与文章汇总","full":"CashewTeam/awesome-smartisanOS","status":"active","at":"2026-07-16","auto":false,"pushed":"2026-09-20"},{"pushed":"2026-08-05","auto":false,"status":"recent","full":"CentyLab/PocketPD","at":"2025-11-24","stars":544,"desc":"PocketPD 开源固件项目","lang":"C++","url":"https://github.com/CentyLab/PocketPD"},{"auto":false,"pushed":"2024-11-03","at":"2025-07-29","full":"medisoft/pcb-coil-generator","status":"stale","stars":4,"desc":"EasyEDA Pro 的 PCB 线圈生成器","url":"https://github.com/medisoft/pcb-coil-generator","lang":"HTML"},{"desc":"6 盘位 2.5 寸 NAS 硬件项目","stars":1207,"url":"https://github.com/thunder439/QNASMINI","lang":"未标注","pushed":"2023-06-02","auto":false,"status":"stale","full":"thunder439/QNASMINI","at":"2025-07-23"},{"lang":"Python","url":"https://github.com/joanbono/awesome-kicad","desc":"KiCad 插件与资源精选合集","stars":657,"at":"2025-06-13","full":"joanbono/awesome-kicad","status":"active","auto":false,"pushed":"2026-12-03"},{"desc":"在 KiCad 里批量浏览下载立创商城 / LCSC 元件库","stars":114,"url":"https://github.com/dsa-t/jlc-kicad-lib-loader","lang":"Python","auto":false,"pushed":"2026-05-06","at":"2025-06-13","full":"dsa-t/jlc-kicad-lib-loader","status":"recent"},{"full":"Robotips/uConfig","status":"recent","at":"2025-03-19","auto":false,"pushed":"2026-02-24","url":"https://github.com/Robotips/uConfig","lang":"C++","desc":"从 PDF 数据手册提取引脚定义并生成 KiCad 符号与库文件","stars":588},{"lang":"C","url":"https://github.com/Forairaaaaa/Monica","desc":"DIY AMOLED 屏智能手表，硬件加固件全自制","stars":984,"status":"recent","full":"Forairaaaaa/Monica","at":"2023-06-04","pushed":"2026-05-14","auto":false},{"url":"https://github.com/LeiWang1999/FPGA","lang":"未标注","desc":"FPGA 入门与优质项目文章合集，含 Vivado / Xilinx 相关资料","stars":5900,"full":"LeiWang1999/FPGA","status":"stale","at":"2022-05-19","auto":false,"pushed":"2022-05-15"},{"desc":"支持离线地图与轨迹记录的 GPS 自行车码表，C + LVGL","stars":6334,"lang":"C","url":"https://github.com/FASTSHIFT/X-TRACK","auto":false,"pushed":"2025-11-08","full":"FASTSHIFT/X-TRACK","status":"dormant","at":"2021-07-23"},{"stars":925,"desc":"Fuchsia OS 官方文档简体中文版","url":"https://github.com/FuchsiaOS/FuchsiaOS-docs-zh_CN","lang":"Rust","pushed":"2023-05-18","auto":false,"status":"stale","full":"FuchsiaOS/FuchsiaOS-docs-zh_CN","at":"2020-12-09"},{"url":"https://github.com/FuchsiaOS/Fuchsia-OS-tutorial","lang":"未标注","desc":"Fuchsia OS 学习资料与教程汇总","stars":349,"full":"FuchsiaOS/Fuchsia-OS-tutorial","status":"stale","at":"2020-12-09","auto":false,"pushed":"2019-07-20"},{"at":"2020-11-28","full":"SmartisanTech/android","status":"stale","auto":false,"pushed":"2023-01-13","lang":"未标注","url":"https://github.com/SmartisanTech/android","desc":"Smartisan OS 完整源码与构建清单","stars":2730},{"full":"Sunbelife/get_smartisan_icon_pack","status":"stale","at":"2020-11-28","auto":false,"pushed":"2020-05-27","lang":"Python","url":"https://github.com/Sunbelife/get_smartisan_icon_pack","stars":38,"desc":"从 Smartisan OS 提取 1400+ 图标的脚本"},{"stars":4897,"desc":"华为 LiteOS 轻量级物联网操作系统源码与开发手册","lang":"C","url":"https://github.com/LiteOS/LiteOS","auto":false,"pushed":"2022-05-31","at":"2020-11-27","full":"LiteOS/LiteOS","status":"stale"},{"pushed":"2020-07-18","auto":false,"status":"stale","full":"Sunbelife/Snowboard-IconPack-for-Smartisan-OS","at":"2020-08-04","stars":100,"desc":"Smartisan OS 的雪地主题图标包","lang":"Python","url":"https://github.com/Sunbelife/Snowboard-IconPack-for-Smartisan-OS"}]},{"id":"cat-frontend","name":"前端与网页开发","emoji":"🌐","count":"2","summary":"网页与前端","repos":[{"desc":"自制 16 键宏键盘，带两个旋钮编码器与四口 USB Hub，主打灯光效果","stars":388,"url":"https://github.com/joshajohnson/Hub16","lang":"HTML","auto":false,"pushed":"2021-06-26","full":"joshajohnson/Hub16","status":"stale","at":"2022-01-06"},{"stars":6572,"desc":"前端零 JavaScript 的异步聊天界面，纯 CSS 实现的怪物级实验","lang":"Ruby","url":"https://github.com/kkuchta/css-only-chat","pushed":"2023-09-08","auto":false,"status":"stale","full":"kkuchta/css-only-chat","at":"2019-05-10"}]},{"id":"cat-learning","repos":[{"desc":"包含中小学数学等学科知识图谱及题库。","stars":9867,"lang":"Python","url":"https://github.com/xiaoyang111222/cn-math-taxonomy","pushed":"2026-12-02","auto":true,"at":"2026-11-04","status":"active","full":"xiaoyang111222/cn-math-taxonomy"},{"desc":"介绍大语言模型基础知识的学习书籍","stars":18673,"lang":"未标注","url":"https://github.com/ZJU-LLMs/Foundations-of-LLMs","pushed":"2025-12-12","auto":true,"status":"recent","full":"ZJU-LLMs/Foundations-of-LLMs","at":"2026-11-03"},{"auto":false,"pushed":"2026-02-25","at":"2026-10-07","full":"bobeff/open-source-games","status":"recent","desc":"开源游戏清单索引","stars":18871,"url":"https://github.com/bobeff/open-source-games","lang":"Python"},{"lang":"Python","url":"https://github.com/luongnv89/claude-howto","stars":47796,"desc":"图解式 Claude Code 指南，从基础概念到高级 Agent，附可直接复制的模板","at":"2026-03-31","full":"luongnv89/claude-howto","status":"active","auto":false,"pushed":"2026-11-21"},{"at":"2026-03-01","full":"hesamsheikh/awesome-openclaw-usecases","status":"recent","auto":false,"pushed":"2026-03-24","lang":"未标注","url":"https://github.com/hesamsheikh/awesome-openclaw-usecases","stars":31640,"desc":"OpenClaw 社区用例合集，看别人怎么用 Agent 省事"},{"stars":25024,"desc":"GitHub 上架游戏的归档清单，覆盖各平台与引擎","lang":"未标注","url":"https://github.com/leereilly/games","pushed":"2025-09-13","auto":false,"at":"2026-02-03","status":"archived","full":"leereilly/games"},{"auto":false,"pushed":"2026-06-29","full":"ZuodaoTech/everyone-can-use-english","status":"recent","at":"2025-09-13","stars":39933,"desc":"《人人都能用英语》开源教材与配套资源","url":"https://github.com/ZuodaoTech/everyone-can-use-english","lang":"TypeScript"},{"at":"2025-09-02","full":"beihaili/Get-Started-with-Web3","status":"active","auto":false,"pushed":"2026-12-03","url":"https://github.com/beihaili/Get-Started-with-Web3","lang":"JavaScript","stars":613,"desc":"双语 AI-native Web3 课程：钱包、比特币、以太坊、DeFi、DAO、llms.txt 与 MCP"},{"pushed":"2026-12-03","auto":false,"status":"active","full":"ProbiusOfficial/Hello-CTF","at":"2025-08-13","stars":4323,"desc":"面向零基础新手的 CTF 入门开源教程，同时补信息差","lang":"HTML","url":"https://github.com/ProbiusOfficial/Hello-CTF"},{"lang":"未标注","url":"https://github.com/sindresorhus/awesome","desc":"覆盖各行各业的 Awesome Lists 总目录","stars":546698,"at":"2025-07-02","full":"sindresorhus/awesome","status":"recent","auto":false,"pushed":"2026-09-02"},{"desc":"比特币白皮书中文全译（仓库暂无官方简介）","stars":1244,"url":"https://github.com/xiaolai/bitcoin-whitepaper-chinese-translation","lang":"HTML","auto":false,"pushed":"2024-06-21","at":"2025-05-28","full":"xiaolai/bitcoin-whitepaper-chinese-translation","status":"stale"},{"auto":false,"pushed":"2026-07-29","at":"2022-05-13","full":"justjavac/free-programming-books-zh_CN","status":"recent","stars":119751,"desc":"免费的中文计算机编程书籍汇总","lang":"未标注","url":"https://github.com/justjavac/free-programming-books-zh_CN"},{"desc":"互联网上的免费书籍索引","stars":16090,"lang":"未标注","url":"https://github.com/ruanyf/free-books","auto":false,"pushed":"2024-03-28","full":"ruanyf/free-books","status":"stale","at":"2022-05-13"},{"url":"https://github.com/fireinthehole2019/awesome-reverse-engineering","lang":"未标注","stars":1,"desc":"全平台逆向工程资源：3500+ 开源工具与2300 篇文章（已停更，工具清单仍可参考）","at":"2022-02-07","status":"stale","full":"fireinthehole2019/awesome-reverse-engineering","pushed":"2019-12-31","auto":false},{"stars":6993,"desc":"超全 Golang 面试题、学习指南与知识图谱","lang":"Go","url":"https://github.com/xiaobaiTech/golangFamily","pushed":"2024-10-13","auto":false,"at":"2021-09-19","status":"stale","full":"xiaobaiTech/golangFamily"},{"url":"https://github.com/SwiftGGTeam/the-swift-programming-language-in-chinese","lang":"Markdown","desc":"Apple 官方《Swift 编程语言》中文版","stars":21153,"at":"2020-11-28","full":"SwiftGGTeam/the-swift-programming-language-in-chinese","status":"recent","auto":false,"pushed":"2026-04-08"},{"stars":159777,"desc":"Java 面试与后端通用面试指南，已扩展到 AI 应用开发","url":"https://github.com/Snailclimb/JavaGuide","lang":"JavaScript","pushed":"2026-11-27","auto":false,"status":"active","full":"Snailclimb/JavaGuide","at":"2020-11-27"},{"lang":"未标注","url":"https://github.com/AobingJava/JavaFamily","desc":"Java 面试与学习指南，覆盖 Java 程序员需掌握的核心知识","stars":36966,"at":"2020-11-27","status":"dormant","full":"AobingJava/JavaFamily","pushed":"2025-11-03","auto":false},{"stars":14689,"desc":"「27 天成为 Java 大神」系列教程","lang":"Java","url":"https://github.com/DuGuQiuBai/Java","pushed":"2024-07-20","auto":false,"at":"2020-11-27","status":"stale","full":"DuGuQiuBai/Java"},{"url":"https://github.com/HelloWorld521/Java","lang":"Java","stars":3858,"desc":"Java 项目实战练习集","at":"2020-11-27","status":"stale","full":"HelloWorld521/Java","pushed":"2024-08-08","auto":false},{"lang":"JavaScript","url":"https://github.com/CyC2018/CS-Notes","stars":186642,"desc":"技术面试必备：算法、操作系统、计算机网络、系统设计笔记","at":"2019-05-10","full":"CyC2018/CS-Notes","status":"active","auto":false,"pushed":"2026-11-27"},{"lang":"未标注","url":"https://github.com/nndl/nndl","desc":"邱锡鹏《神经网络与深度学习》第二版电子书与配套学习资源","stars":19665,"at":"2019-05-08","status":"active","full":"nndl/nndl","pushed":"2026-09-06","auto":false},{"auto":false,"pushed":"2026-12-01","at":"2019-05-04","full":"jaywcjlove/linux-command","status":"active","stars":37392,"desc":"Linux 命令大全搜索工具：手册、详解、学习资料全收录","lang":"Markdown","url":"https://github.com/jaywcjlove/linux-command"},{"at":"2019-05-03","full":"jackfrued/Python-100-Days","status":"recent","auto":false,"pushed":"2026-07-29","url":"https://github.com/jackfrued/Python-100-Days","lang":"Jupyter Notebook","stars":188108,"desc":"Python 从新手到大师的 100 天学习路线，含 Jupyter Notebook"}],"count":"24","summary":"教程、书籍与 Awesome Lists","name":"学习资料与教程","emoji":"📚"},{"summary":"游戏与模拟器","count":"6","name":"游戏与模拟器","emoji":"🎮","id":"cat-games","repos":[{"url":"https://github.com/Eglantine-Community/Eglantine","lang":"C++","desc":"实验性的任天堂 Switch 2 模拟器","stars":6381,"full":"Eglantine-Community/Eglantine","status":"active","at":"2026-11-03","auto":true,"pushed":"2026-12-02"},{"stars":27,"desc":"NFS Most Wanted 2012 安卓版移植到 Switch 的非官方自制软件","lang":"C++","url":"https://github.com/SantiBros/NFSMostWanted2012-Android-Switch","auto":false,"pushed":"2026-11-09","at":"2026-10-20","full":"SantiBros/NFSMostWanted2012-Android-Switch","status":"active"},{"status":"active","full":"jhaizhou-ops/d2r-mobile","at":"2026-10-13","pushed":"2026-12-03","auto":false,"url":"https://github.com/jhaizhou-ops/d2r-mobile","lang":"C","stars":5423,"desc":"《暗黑破坏神 2：复活》兼容层，让你自己的存档跑在手机和平板上"},{"pushed":"2026-08-12","auto":false,"at":"2026-10-12","status":"recent","full":"DL-Community/DancingLine-CommunityEdition","stars":125,"desc":"《 Dancing Line》社区版公开下载仓库","lang":"未标注","url":"https://github.com/DL-Community/DancingLine-CommunityEdition"},{"full":"KsanaDock/Microverse","status":"recent","at":"2025-10-12","auto":false,"pushed":"2026-04-10","lang":"GDScript","url":"https://github.com/KsanaDock/Microverse","desc":"基于 Godot 4 的 AI 社会沙盒：虚拟世界里的角色各有性格与关系，模拟群体智能","stars":2523},{"pushed":"2026-12-02","auto":false,"status":"active","full":"shadps4-emu/shadPS4","at":"2025-04-16","desc":"C++ 编写的 PlayStation 4 模拟器，支持 Win/Linux/macOS/FreeBSD","stars":34438,"lang":"C++","url":"https://github.com/shadps4-emu/shadPS4"}]},{"repos":[{"at":"2026-11-28","status":"active","full":"togg53192-cmd/jailbreaks","pushed":"2026-12-02","auto":true,"lang":"未标注","url":"https://github.com/togg53192-cmd/jailbreaks","desc":"收集各种越狱方法和脚本的仓库","stars":24666},{"status":"active","full":"sherlock-project/sherlock","at":"2026-11-09","pushed":"2026-12-03","auto":true,"lang":"Python","url":"https://github.com/sherlock-project/sherlock","stars":120551,"desc":"根据用户名查找社交媒体账号的 OSINT 工具"},{"status":"recent","full":"assafdori/bypass-mdm","at":"2026-09-09","pushed":"2026-02-08","auto":false,"url":"https://github.com/assafdori/bypass-mdm","lang":"Shell","stars":2700,"desc":"绕过 macOS 的 MDM 设备管理限制（至 Golden Gate 版本）"},{"at":"2026-03-04","full":"LadybirdBrowser/ladybird","status":"active","auto":false,"pushed":"2026-12-03","url":"https://github.com/LadybirdBrowser/ladybird","lang":"Rust","desc":"真正独立的浏览器，从零自研引擎，不依赖 Chromium","stars":70258},{"desc":"基于ClashMeta的多平台代理客户端","stars":67108,"lang":"Dart","url":"https://github.com/concord-net/FlClash","auto":true,"pushed":"2026-11-26","full":"concord-net/FlClash","status":"active","at":"2025-09-07"},{"url":"https://github.com/minbrowser/min","lang":"JavaScript","desc":"快速、极简、注重隐私的浏览器","stars":9275,"at":"2025-06-25","status":"active","full":"minbrowser/min","pushed":"2026-11-29","auto":false}],"emoji":"🔒","name":"隐私、安全与逆向","count":"6","summary":"隐私、安全与逆向工程","id":"cat-security"},{"id":"cat-life","emoji":"🌱","name":"生活、健康与个人成长","count":"7","summary":"健身、做饭、副业与人生指南","repos":[{"status":"active","full":"BeckyGlobal/PaidToStudyAbroad","at":"2026-10-25","pushed":"2026-11-10","auto":false,"url":"https://github.com/BeckyGlobal/PaidToStudyAbroad","lang":"HTML","desc":"《高性价比人生指南·海外版》：奖学金、免学费、带薪读博等 71 条，只引官方来源","stars":1575},{"pushed":"2026-11-30","auto":false,"status":"active","full":"eternity4719/HowToLiveBetter","at":"2026-09-16","desc":"高性价比人生指南：长寿防病、急救、理财、法律红线，每条标注成本与证据等级","stars":78325,"lang":"HTML","url":"https://github.com/eternity4719/HowToLiveBetter"},{"desc":"像老乡鸡那样做饭：按《老乡鸡菜品溯源报告》整理的菜谱","stars":24937,"url":"https://github.com/Gar-b-age/CookLikeHOC","lang":"JavaScript","auto":false,"pushed":"2026-10-03","full":"Gar-b-age/CookLikeHOC","status":"active","at":"2026-02-03"},{"status":"recent","full":"easychen/opc-methodology","at":"2025-11-12","pushed":"2026-04-23","auto":false,"lang":"PHP","url":"https://github.com/easychen/opc-methodology","stars":17154,"desc":"《一人企业方法论》第二版，非技术人群做副业的通用框架"},{"stars":12213,"desc":"《精益副业》：程序员如何优雅地做副业","lang":"未标注","url":"https://github.com/easychen/lean-side-bussiness","pushed":"2024-03-28","auto":false,"at":"2025-11-12","status":"stale","full":"easychen/lean-side-bussiness"},{"pushed":"2026-11-24","auto":false,"status":"active","full":"Snouzy/workout-cool","at":"2025-06-23","desc":"开源健身教练平台：制定训练计划、追踪进度、内置动作数据库","stars":8726,"url":"https://github.com/Snouzy/workout-cool","lang":"TypeScript"},{"full":"evil-huawei/evil-huawei","status":"stale","at":"2019-12-03","auto":false,"pushed":"2021-07-01","lang":"JavaScript","url":"https://github.com/evil-huawei/evil-huawei","stars":9499,"desc":"记录华为历次争议事件的档案库"}]}]}</script>
+
+<script type="text/babel" data-presets="react">
+const { useState, useEffect, useMemo, useRef, useContext } = React;
+
+const REPO_URL = 'https://github.com/changshiyu12138/github-stars-map';
+const RAW_URL = 'https://raw.githubusercontent.com/changshiyu12138/github-stars-map/main/README.md';
+
+const BUILTIN = JSON.parse(document.getElementById('builtin-data').textContent);
+
+const ThemeCtx = React.createContext({ dark: false, toggle: function () {} });
+
+const STATUS_COLORS = {
+  light: {
+    active: '#2da44e', recent: '#0969da', dormant: '#9a6700',
+    stale: '#cf222e', archived: '#6e7781', unknown: '#8b949e',
+  },
+  dark: {
+    active: '#3fb950', recent: '#58a6ff', dormant: '#d29922',
+    stale: '#f85149', archived: '#8b949e', unknown: '#6e7681',
+  },
+};
+
+const LANG_COLORS = {
+  'Python': '#3572A5', 'TypeScript': '#3178c6', 'JavaScript': '#f1e05a',
+  'C': '#555555', 'C#': '#178600', 'C++': '#f34b7d',
+  'HTML': '#e34c26', 'CSS': '#563d7c', 'Java': '#b07219',
+  'Go': '#00ADD8', 'Go Template': '#00ADD8', 'Rust': '#dea584',
+  'Shell': '#89e051', 'Dart': '#00B4AB', 'Swift': '#F05138',
+  'Kotlin': '#A97BFF', 'Markdown': '#083fa1', 'PHP': '#4F5D95',
+  'Ruby': '#701516', 'Jupyter Notebook': '#DA5B0B', 'GDScript': '#355570',
+  'GLSL': '#5686a5', 'Objective-C++': '#438eff', 'Smali': '#8ca9d5',
+  '未标注': '#8b949e',
+};
+const FALLBACK_PALETTE = ['#8b949e', '#7f9c8f', '#8893a8', '#a3947d', '#9c857f', '#8f8fa8', '#7a8899', '#a08f7a'];
+function langColor(lang) {
+  if (LANG_COLORS[lang]) return LANG_COLORS[lang];
+  let h = 0;
+  for (const ch of String(lang)) h = (h * 31 + ch.codePointAt(0)) >>> 0;
+  return FALLBACK_PALETTE[h % FALLBACK_PALETTE.length];
+}
+
+const STATUS_META = {
+  active:   { label: '活跃' },
+  recent:   { label: '近期' },
+  dormant:  { label: '半休眠' },
+  stale:    { label: '停更' },
+  archived: { label: '已归档' },
+  unknown:  { label: '未知' },
+};
+
+function fmtStars(n) {
+  if (n >= 100000) return Math.round(n / 1000) + 'k';
+  if (n >= 10000) return (n / 1000).toFixed(1).replace(/\.0$/, '') + 'k';
+  return n.toLocaleString('en-US');
+}
+function fmtFull(n) { return n.toLocaleString('en-US'); }
+
+function parseReadme(md) {
+  const s = md.indexOf('## 📚 项目清单');
+  const e = md.indexOf('## ⭐');
+  if (s < 0 || e < 0 || e <= s) return null;
+  const section = md.slice(s, e);
+  const STATUS = { '🟢': 'active', '🔵': 'recent', '🟡': 'dormant', '🔴': 'stale', '⚫': 'archived', '⚪': 'unknown' };
+  const rowRe = /^\| \[`([^`]+)`\]\((https:\/\/github\.com\/[^)]+)\) \| (.+) \| ([🟢🔵🟡🔴⚫⚪]) \| ([\d-]+) \| (.+?) \| ([\d,]+) \| (\d{4}-\d{2}-\d{2}) \|$/u;
+  const cats = [];
+  let cur = null;
+  for (const raw of section.split('\n')) {
+    const line = raw.trim();
+    const a = line.match(/^<a id="(cat-[\w-]+)"><\/a>$/);
+    if (a) { cur = { id: a[1], emoji: '', name: '', count: 0, summary: '', repos: [] }; cats.push(cur); continue; }
+    if (!cur) continue;
+    const h = line.match(/^### (.+?) · (\d+)$/);
+    if (h) {
+      const m = h[1].match(/^(\S+)\s+(.+)$/);
+      cur.emoji = m ? m[1] : '';
+      cur.name = m ? m[2] : h[1];
+      cur.count = +h[2];
+      continue;
+    }
+    if (line[0] === '>' && !cur.summary && !line.startsWith('|')) {
+      cur.summary = line.slice(1).trim();
+      continue;
+    }
+    const r = line.match(rowRe);
+    if (r) {
+      cur.repos.push({
+        full: r[1], url: r[2],
+        desc: r[3].replace(/^🤖\s*/, ''),
+        auto: /^🤖/.test(r[3]),
+        status: STATUS[r[4]] || 'unknown',
+        pushed: r[5], lang: r[6],
+        stars: +r[7].replace(/,/g, ''),
+        at: r[8],
+      });
+    }
+  }
+  const updated = (md.match(/最后更新\s*(\d{4}-\d{2}-\d{2})/) || [])[1] || '';
+  const ok = cats.length > 0 && cats.every(c => c.name && c.count === c.repos.length && c.repos.length > 0);
+  return ok ? { updated, total: cats.reduce((t, c) => t + c.repos.length, 0), categories: cats } : null;
+}
+
+const SunIcon = ({ className }) => (
+  <svg viewBox="0 0 16 16" fill="currentColor" className={className} aria-hidden="true">
+    <path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm0-1.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm5.657-8.157a.75.75 0 0 1 0 1.061l-1.061 1.06a.749.749 0 1 1-1.06-1.06l1.06-1.06a.75.75 0 0 1 1.06 0Zm-9.193 9.193a.75.75 0 0 1 0 1.06l-1.06 1.061a.749.749 0 1 1-1.061-1.06l1.06-1.061a.75.75 0 0 1 1.061 0ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 13a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0v-1.5A.75.75 0 0 1 8 13ZM1.5 8a.75.75 0 0 1 .75-.75h1.5a.75.75 0 0 1 0 1.5h-1.5A.75.75 0 0 1 1.5 8Zm13 0a.75.75 0 0 1-.75.75h-1.5a.75.75 0 0 1 0-1.5h1.5A.75.75 0 0 1 14.5 8Zm-2.102-7.804a.75.75 0 0 1 .058 1.058l-1.06 1.06a.75.75 0 0 1-1.06-1.06l1.06-1.06a.75.75 0 0 1 1.06.058Zm-9.193 9.193a.75.75 0 0 1 .058 1.06l-1.06 1.061a.75.75 0 1 1-1.06-1.06l1.06-1.061a.75.75 0 0 1 1.06-.058ZM2.343 2.343a.75.75 0 0 1 1.06 0l1.06 1.06a.75.75 0 0 1-1.06 1.061l-1.06-1.06a.75.75 0 0 1 0-1.061Zm9.193 9.193a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.06 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061Z"/>
+  </svg>
+);
+
+const MoonIcon = ({ className }) => (
+  <svg viewBox="0 0 16 16" fill="currentColor" className={className} aria-hidden="true">
+    <path d="M9.598 1.591a.749.749 0 0 1 .785-.175 7.001 7.001 0 1 1-8.967 8.967.75.75 0 0 1 .961-.96 5.5 5.5 0 0 0 7.046-7.046.75.75 0 0 1 .175-.786Zm1.616 1.945a7 7 0 0 1-7.678 7.678 5.499 5.499 0 1 0 7.678-7.678Z"/>
+  </svg>
+);
+
+function ParticleField() {
+  const canvasRef = useRef(null);
+  const { dark } = useContext(ThemeCtx);
+  const darkRef = useRef(dark);
+  useEffect(() => { darkRef.current = dark; }, [dark]);
+
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return undefined;
+    const ctx = canvas.getContext('2d');
+    const host = canvas.parentElement;
+    const fine = matchMedia('(pointer: fine)').matches;
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let raf = 0, w = 0, h = 0, hidden = document.hidden;
+    const mouse = { x: -9999, y: -9999 };
+    let parts = [];
+
+    function seed() {
+      const n = Math.max(30, Math.min(120, Math.round((w * h) / 2200)));
+      parts = [];
+      for (let i = 0; i < n; i++) {
+        parts.push({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          vx: (Math.random() - 0.5) * 0.18,
+          vy: (Math.random() - 0.5) * 0.18,
+          r: Math.random() < 0.12 ? 1.6 + Math.random() * 0.9 : 0.8 + Math.random() * 0.8,
+          blue: Math.random() < 0.38,
+          tw: Math.random() * Math.PI * 2,
+          ts: 0.004 + Math.random() * 0.01,
+        });
+      }
+    }
+    function resize() {
+      const rect = host.getBoundingClientRect();
+      const dpr = Math.min(2, window.devicePixelRatio || 1);
+      w = rect.width; h = rect.height;
+      canvas.width = Math.max(1, Math.round(w * dpr));
+      canvas.height = Math.max(1, Math.round(h * dpr));
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      seed();
+      if (reduced) step();
+    }
+    function palette() {
+      return darkRef.current
+        ? { dotA: '88,166,255', dotB: '139,148,158', line: '88,166,255', lineMax: 0.16, dotMax: 0.85 }
+        : { dotA: '9,105,218', dotB: '140,149,159', line: '9,105,218', lineMax: 0.14, dotMax: 0.55 };
+    }
+    function step() {
+      ctx.clearRect(0, 0, w, h);
+      const P = palette();
+      const LINK = 110;
+      for (const p of parts) {
+        p.x += p.vx; p.y += p.vy; p.tw += p.ts;
+        if (p.x < -20) p.x = w + 20; else if (p.x > w + 20) p.x = -20;
+        if (p.y < -20) p.y = h + 20; else if (p.y > h + 20) p.y = -20;
+      }
+      ctx.lineWidth = 1;
+      for (let i = 0; i < parts.length; i++) {
+        const a = parts[i];
+        for (let j = i + 1; j < parts.length; j++) {
+          const b = parts[j];
+          const dx = a.x - b.x, dy = a.y - b.y;
+          const d2 = dx * dx + dy * dy;
+          if (d2 < LINK * LINK) {
+            const al = (1 - Math.sqrt(d2) / LINK) * P.lineMax;
+            ctx.strokeStyle = 'rgba(' + P.line + ',' + al.toFixed(3) + ')';
+            ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+          }
+        }
+      }
+      if (mouse.x >= 0) {
+        const MR = 150;
+        for (const p of parts) {
+          const dx = p.x - mouse.x, dy = p.y - mouse.y;
+          const d2 = dx * dx + dy * dy;
+          if (d2 < MR * MR) {
+            const al = (1 - Math.sqrt(d2) / MR) * (P.lineMax + 0.08);
+            ctx.strokeStyle = 'rgba(' + P.line + ',' + al.toFixed(3) + ')';
+            ctx.beginPath(); ctx.moveTo(mouse.x, mouse.y); ctx.lineTo(p.x, p.y); ctx.stroke();
+          }
+        }
+      }
+      for (const p of parts) {
+        const base = p.blue ? P.dotA : P.dotB;
+        const twk = 0.45 + 0.55 * (0.5 + 0.5 * Math.sin(p.tw));
+        const al = (p.blue ? P.dotMax : P.dotMax * 0.8) * twk;
+        ctx.beginPath();
+        ctx.fillStyle = 'rgba(' + base + ',' + al.toFixed(3) + ')';
+        ctx.arc(p.x, p.y, p.r, 0, 6.2832);
+        ctx.fill();
+      }
+    }
+    function loop() { step(); if (!reduced) raf = requestAnimationFrame(loop); }
+    function start() { if (!reduced && !hidden && !raf) raf = requestAnimationFrame(loop); }
+    function stop() { if (raf) { cancelAnimationFrame(raf); raf = 0; } }
+    function onMove(e) {
+      const rect = canvas.getBoundingClientRect();
+      mouse.x = e.clientX - rect.left;
+      mouse.y = e.clientY - rect.top;
+    }
+    function onLeave() { mouse.x = -9999; mouse.y = -9999; }
+    function onVis() {
+      hidden = document.hidden;
+      if (hidden) stop(); else start();
+    }
+    const ro = new ResizeObserver(resize);
+    ro.observe(host);
+    resize();
+    start();
+    if (fine) {
+      host.addEventListener('mousemove', onMove);
+      host.addEventListener('mouseleave', onLeave);
+    }
+    document.addEventListener('visibilitychange', onVis);
+    return () => {
+      stop();
+      ro.disconnect();
+      if (fine) {
+        host.removeEventListener('mousemove', onMove);
+        host.removeEventListener('mouseleave', onLeave);
+      }
+      document.removeEventListener('visibilitychange', onVis);
+    };
+  }, []);
+
+  return (
+    <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+      <canvas ref={canvasRef} className="particle-canvas h-full w-full" />
+      <div className="absolute inset-y-0 left-0 w-[55%] bg-gradient-to-r from-white/80 via-white/35 to-transparent dark:from-[#161b22]/80 dark:via-[#161b22]/35" />
+    </div>
+  );
+}
+
+const GithubIcon = ({ className }) => (
+  <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+    <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+  </svg>
+);
+
+const SearchIcon = ({ className }) => (
+  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className={className} aria-hidden="true">
+    <circle cx="7" cy="7" r="4.5" />
+    <line x1="10.5" y1="10.5" x2="14" y2="14" />
+  </svg>
+);
+
+const StarIcon = ({ className }) => (
+  <svg viewBox="0 0 16 16" fill="currentColor" className={className} aria-hidden="true">
+    <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
+  </svg>
+);
+
+function Avatar({ full }) {
+  const owner = full.split('/')[0];
+  const [failed, setFailed] = useState(false);
+  if (failed) {
+    return (
+      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[#d0d7de] bg-[#f6f8fa] text-sm font-semibold text-[#57606a] dark:border-[#30363d] dark:bg-[#161b22] dark:text-[#8b949e]">
+        {owner[0].toUpperCase()}
+      </div>
+    );
+  }
+  return (
+    <img
+      src={'https://github.com/' + owner + '.png?size=80'}
+      alt=""
+      loading="lazy"
+      onError={() => setFailed(true)}
+      className="h-10 w-10 shrink-0 rounded-lg border border-[#d0d7de] bg-white dark:border-[#30363d] dark:bg-[#161b22]"
+    />
+  );
+}
+
+function RepoCard({ r, i }) {
+  const st = STATUS_META[r.status] || STATUS_META.unknown;
+  const { dark } = useContext(ThemeCtx);
+  const stColor = (STATUS_COLORS[dark ? 'dark' : 'light'])[r.status] || STATUS_COLORS[dark ? 'dark' : 'light'].unknown;
+  return (
+    <a
+      href={r.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      title={r.full + '\n⭐ ' + fmtFull(r.stars) + ' stars\n状态：' + st.label + '（最后提交 ' + r.pushed + '）\n收藏于 ' + r.at + (r.desc ? '\n\n' + r.desc : '')}
+      className="card-in group block rounded-xl border border-[#d0d7de] bg-white p-4 transition-all duration-200 ease-out hover:-translate-y-1 hover:border-[#c0c8cf] hover:shadow-[0_8px_20px_rgba(105,118,130,0.16)] dark:border-[#30363d] dark:bg-[#161b22] dark:hover:border-[#3d444d] dark:hover:shadow-[0_8px_20px_rgba(1,4,9,0.5)]"
+      style={{ animationDelay: Math.min(i, 30) * 14 + 'ms' }}
+    >
+      <div className="flex items-start gap-3">
+        <Avatar full={r.full} />
+        <div className="flex min-w-0 flex-1 items-center gap-2 pt-1.5">
+          <h3 className="truncate text-[15px] font-semibold leading-6 text-[#24292f] transition-colors duration-200 group-hover:text-[#0969da] dark:text-[#e6edf3] dark:group-hover:text-[#58a6ff]">
+            {r.full}
+          </h3>
+          <span
+            className="h-2 w-2 shrink-0 rounded-full"
+            style={{ backgroundColor: stColor }}
+            title={st.label + ' · 最后提交 ' + r.pushed}
+          />
+        </div>
+      </div>
+      <p className="mt-2.5 min-h-[48px] text-sm leading-6 text-[#57606a] line-clamp-2 dark:text-[#8b949e]">
+        {r.desc || '（暂无说明）'}
+      </p>
+      <div className="mt-3 flex items-center gap-2.5 border-t border-[#eaeef2] pt-3 text-xs text-[#57606a] dark:border-[#21262d] dark:text-[#8b949e]">
+        <span className="flex shrink-0 items-center gap-1.5">
+          <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: langColor(r.lang) }} />
+          {r.lang}
+        </span>
+        <span className="flex shrink-0 items-center gap-1 tabular-nums">
+          <StarIcon className="h-3.5 w-3.5 text-[#8c959f] dark:text-[#6e7681]" />
+          {fmtStars(r.stars)}
+        </span>
+        {r.auto && (
+          <span
+            className="shrink-0 rounded-full border border-[#d0d7de] bg-white px-1.5 py-px text-[10px] text-[#8c959f] dark:border-[#30363d] dark:bg-[#0d1117] dark:text-[#6e7681]"
+            title="分类与说明由 Copilot 自动生成"
+          >
+            🤖
+          </span>
+        )}
+        <span
+          className="ml-auto inline-flex max-w-[170px] items-center gap-1 rounded-full border border-[#d0d7de] bg-[#f6f8fa] px-2 py-0.5 text-[11px] text-[#57606a] dark:border-[#30363d] dark:bg-[#21262d] dark:text-[#8b949e]"
+          title={r.cat.name}
+        >
+          <span className="shrink-0">{r.cat.emoji}</span>
+          <span className="truncate">{r.cat.name}</span>
+        </span>
+      </div>
+    </a>
+  );
+}
+
+const CACHE_KEY = 'gsm-cache-v1';
+function loadCache() {
+  try {
+    const j = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null');
+    return j && j.updated && j.data && j.data.categories ? j : null;
+  } catch (e) { return null; }
+}
+function saveCache(data) {
+  try { localStorage.setItem(CACHE_KEY, JSON.stringify(data)); } catch (e) {}
+}
+
+async function fetchLatest() {
+  const sources = [
+    RAW_URL,
+    'https://cdn.jsdelivr.net/gh/changshiyu12138/github-stars-map@main/README.md',
+  ];
+  for (const base of sources) {
+    try {
+      const res = await fetch(base + '?t=' + Math.floor(Date.now() / 300000), { signal: AbortSignal.timeout(9000) });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const parsed = parseReadme(await res.text());
+      if (parsed) return parsed;
+    } catch (e) {}
+  }
+  return null;
+}
+
+function App() {
+  const initialParams = useMemo(() => {
+    try { return new URLSearchParams(window.location.search); } catch (e) { return new URLSearchParams(); }
+  }, []);
+  const [data, setData] = useState(() => {
+    const cached = loadCache();
+    return cached && cached.updated >= BUILTIN.updated ? cached.data : BUILTIN;
+  });
+  const [sync, setSync] = useState('syncing');
+  const [q, setQ] = useState(initialParams.get('q') || '');
+  const [sort, setSort] = useState('starred');
+  const [cat, setCat] = useState(() => {
+    const c = initialParams.get('cat');
+    return c && BUILTIN.categories.some(x => x.id === c) ? c : 'all';
+  });
+  const searchRef = useRef(null);
+  const [dark, setDark] = useState(() => document.documentElement.classList.contains('dark'));
+  const toggleTheme = () => {
+    setDark(d => {
+      const nd = !d;
+      document.documentElement.classList.toggle('dark', nd);
+      try { localStorage.setItem('gsm-theme', nd ? 'dark' : 'light'); } catch (e) {}
+      return nd;
+    });
+  };
+  useEffect(() => {
+    const m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute('content', dark ? '#0d1117' : '#f6f8fa');
+  }, [dark]);
+
+  useEffect(() => {
+    if (initialParams.has('offline')) { setSync('failed'); return; }
+    let alive = true;
+    (async () => {
+      const parsed = await fetchLatest();
+      if (!alive) return;
+      if (parsed) {
+        const cached = loadCache();
+        if (!cached || parsed.updated >= cached.updated) {
+          setData(parsed);
+          saveCache(parsed);
+        }
+        setSync('synced');
+      } else {
+        setSync(loadCache() ? 'cached' : 'failed');
+      }
+    })();
+    return () => { alive = false; };
+  }, []);
+
+  useEffect(() => {
+    const handler = (e) => {
+      const tag = (document.activeElement && document.activeElement.tagName) || '';
+      if (e.key === '/' && tag !== 'INPUT' && tag !== 'SELECT' && tag !== 'TEXTAREA') {
+        e.preventDefault();
+        if (searchRef.current) searchRef.current.focus();
+      }
+    };
+    window.addEventListener('keydown', handler);
+    return () => window.removeEventListener('keydown', handler);
+  }, []);
+
+  useEffect(() => {
+    try {
+      const p = new URLSearchParams();
+      if (q) p.set('q', q);
+      if (cat !== 'all') p.set('cat', cat);
+      const s = p.toString();
+      window.history.replaceState(null, '', window.location.pathname + (s ? '?' + s : ''));
+    } catch (e) {}
+  }, [q, cat]);
+
+  const allRepos = useMemo(
+    () => data.categories.flatMap(c => c.repos.map(r => Object.assign({}, r, { cat: c }))),
+    [data]
+  );
+
+  const filtered = useMemo(() => {
+    let list = cat === 'all' ? allRepos : allRepos.filter(r => r.cat.id === cat);
+    const t = q.trim().toLowerCase();
+    if (t) {
+      list = list.filter(r =>
+        r.full.toLowerCase().includes(t) ||
+        (r.desc || '').toLowerCase().includes(t) ||
+        r.lang.toLowerCase().includes(t) ||
+        r.cat.name.toLowerCase().includes(t)
+      );
+    }
+    const cmp = sort === 'stars'
+      ? (a, b) => b.stars - a.stars
+      : sort === 'pushed'
+        ? (a, b) => b.pushed.localeCompare(a.pushed)
+        : (a, b) => b.at.localeCompare(a.at);
+    return list.slice().sort(cmp);
+  }, [allRepos, cat, q, sort]);
+
+  const syncView = {
+    syncing: { text: '同步最新数据…', color: dark ? '#6e7681' : '#8b949e', pulse: true },
+    synced:  { text: '已同步 ' + data.updated, color: dark ? '#3fb950' : '#2da44e', pulse: false },
+    cached:  { text: '离线缓存 ' + data.updated, color: dark ? '#58a6ff' : '#0969da', pulse: false, title: '本次未能联网，使用上次成功同步的数据。' },
+    failed:  { text: '快照 ' + BUILTIN.updated, color: dark ? '#d29922' : '#9a6700', pulse: false, title: '无法连接 GitHub，已使用页面内置数据。' },
+  }[sync];
+
+  const total = data.total;
+  const isFiltered = cat !== 'all' || q.trim() !== '';
+
+  const pillButtons = (
+    <>
+      <button
+        onClick={() => setCat('all')}
+        className={
+          'inline-flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 text-sm transition-colors duration-200 ' +
+          (cat === 'all'
+            ? 'border-[#0969da] bg-[#0969da] text-white dark:border-[#1f6feb] dark:bg-[#1f6feb]'
+            : 'border-[#d0d7de] bg-white text-[#57606a] hover:bg-[#f6f8fa] hover:text-[#24292f] dark:border-[#30363d] dark:bg-[#161b22] dark:text-[#8b949e] dark:hover:bg-[#21262d] dark:hover:text-[#e6edf3]')
+        }
+      >
+        全部
+        <span className={'tabular-nums ' + (cat === 'all' ? 'text-white/75' : 'text-[#8c959f] dark:text-[#6e7681]')}>{total}</span>
+      </button>
+      {data.categories.map(c => (
+        <button
+          key={c.id}
+          onClick={() => setCat(c.id)}
+          title={c.summary}
+          className={
+            'inline-flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 text-sm transition-colors duration-200 ' +
+            (cat === c.id
+              ? 'border-[#0969da] bg-[#0969da] text-white dark:border-[#1f6feb] dark:bg-[#1f6feb]'
+              : 'border-[#d0d7de] bg-white text-[#57606a] hover:bg-[#f6f8fa] hover:text-[#24292f] dark:border-[#30363d] dark:bg-[#161b22] dark:text-[#8b949e] dark:hover:bg-[#21262d] dark:hover:text-[#e6edf3]')
+          }
+        >
+          <span>{c.emoji}</span>
+          <span>{c.name}</span>
+          <span className={'tabular-nums ' + (cat === c.id ? 'text-white/75' : 'text-[#8c959f] dark:text-[#6e7681]')}>{c.count}</span>
+        </button>
+      ))}
+    </>
+  );
+
+  return (
+    <ThemeCtx.Provider value={{ dark, toggle: toggleTheme }}>
+      <div className="min-h-screen">
+        <header className="relative overflow-hidden border-b border-[#eaeef2] bg-gradient-to-b from-white to-[#f6f8fa] transition-colors duration-300 dark:border-[#21262d] dark:from-[#161b22] dark:to-[#0d1117]">
+          <ParticleField />
+          <div className="relative mx-auto flex max-w-6xl items-center gap-4 px-4 py-10 md:py-14">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#d0d7de] bg-white text-[#57606a] shadow-sm dark:border-[#30363d] dark:bg-[#0d1117] dark:text-[#8b949e]">
+              <GithubIcon className="h-6 w-6" />
+            </div>
+            <div className="min-w-0 flex-1">
+              <h1 className="truncate text-xl font-semibold tracking-tight text-[#24292f] dark:text-[#e6edf3] md:text-2xl">GitHub Stars Map</h1>
+              <p className="mt-1 text-sm text-[#57606a] dark:text-[#8b949e]">
+                {total} 个星标项目 · {data.categories.length} 个主题分类 · 数据更新于 {data.updated}
+              </p>
+            </div>
+            <button
+              onClick={toggleTheme}
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[#d0d7de] bg-white/70 text-[#57606a] transition-colors duration-200 hover:bg-[#f6f8fa] hover:text-[#24292f] dark:border-[#30363d] dark:bg-[#0d1117]/70 dark:text-[#8b949e] dark:hover:bg-[#21262d] dark:hover:text-[#e6edf3]"
+              aria-label={dark ? '切换到浅色模式' : '切换到夜间模式'}
+              title={dark ? '切换到浅色模式' : '切换到夜间模式'}
+            >
+              {dark ? <SunIcon className="h-4 w-4" /> : <MoonIcon className="h-4 w-4" />}
+            </button>
+            <a
+              href={REPO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hidden h-9 shrink-0 items-center gap-2 rounded-lg border border-[#d0d7de] bg-white/70 px-3.5 text-sm font-medium text-[#24292f] transition-colors duration-200 hover:bg-[#f6f8fa] md:inline-flex dark:border-[#30363d] dark:bg-[#0d1117]/70 dark:text-[#e6edf3] dark:hover:bg-[#21262d]"
+            >
+              <GithubIcon className="h-4 w-4 text-[#57606a] dark:text-[#8b949e]" />
+              GitHub 仓库
+            </a>
+          </div>
+        </header>
+
+        <div className="sticky top-0 z-20 border-b border-[#d0d7de] bg-white/85 backdrop-blur-md transition-colors duration-300 dark:border-[#30363d] dark:bg-[#0d1117]/85">
+          <div className="mx-auto max-w-6xl space-y-2.5 px-4 py-3">
+            <div className="flex items-center gap-2">
+              <div className="relative flex-1">
+                <SearchIcon className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#8c959f] dark:text-[#6e7681]" />
+                <input
+                  ref={searchRef}
+                  value={q}
+                  onChange={e => setQ(e.target.value)}
+                  type="text"
+                  placeholder="搜索项目名、描述或语言…  按 / 快速聚焦"
+                  className="h-9 w-full rounded-lg border border-[#d0d7de] bg-white pl-9 pr-8 text-sm text-[#24292f] placeholder-[#8c959f] outline-none transition-all duration-200 focus:border-[#0969da] focus:ring-2 focus:ring-[#0969da]/25 dark:border-[#30363d] dark:bg-[#0d1117] dark:text-[#e6edf3] dark:placeholder-[#6e7681] dark:focus:border-[#1f6feb] dark:focus:ring-[#1f6feb]/40"
+                />
+                {q && (
+                  <button
+                    onClick={() => setQ('')}
+                    className="absolute right-2 top-1/2 flex h-5 w-5 -translate-y-1/2 items-center justify-center rounded-full text-[#8c959f] transition-colors duration-150 hover:bg-[#f6f8fa] hover:text-[#57606a] dark:hover:bg-[#21262d] dark:hover:text-[#8b949e]"
+                    aria-label="清除搜索"
+                  >
+                    <svg viewBox="0 0 16 16" fill="currentColor" className="h-3 w-3"><path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 1 1 1.06 1.06L9.06 8l3.22 3.22a.749.749 0 1 1-1.06 1.06L8 9.06l-3.22 3.22a.749.749 0 1 1-1.06-1.06L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"/></svg>
+                  </button>
+                )}
+              </div>
+              <select
+                value={sort}
+                onChange={e => setSort(e.target.value)}
+                className="h-9 cursor-pointer rounded-lg border border-[#d0d7de] bg-white px-2.5 text-sm text-[#57606a] outline-none transition-colors duration-200 hover:border-[#c0c8cf] focus:border-[#0969da] dark:border-[#30363d] dark:bg-[#0d1117] dark:text-[#8b949e] dark:hover:border-[#3d444d] dark:focus:border-[#1f6feb]"
+              >
+                <option value="starred">最新收藏</option>
+                <option value="stars">最多 Star</option>
+                <option value="pushed">最近更新</option>
+              </select>
+              <span
+                className="hidden items-center gap-1.5 whitespace-nowrap text-xs text-[#8c959f] sm:flex dark:text-[#6e7681]"
+                title={syncView.title}
+              >
+                <span
+                  className={'h-2 w-2 rounded-full ' + (syncView.pulse ? 'soft-pulse' : '')}
+                  style={{ backgroundColor: syncView.color }}
+                />
+                {syncView.text}
+              </span>
+            </div>
+            <div className="group/tabs relative md:pr-7" title="鼠标悬停展开全部分类">
+              <div className="md:max-h-9 md:overflow-hidden transition-[max-height] duration-300 ease-out md:group-hover/tabs:max-h-56">
+                <div className="no-scrollbar flex gap-1.5 overflow-x-auto md:flex-wrap">
+                  {pillButtons}
+                </div>
+              </div>
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="pointer-events-none absolute right-0 top-2 hidden h-4 w-4 text-[#8c959f] transition-transform duration-300 ease-out md:block md:group-hover/tabs:rotate-180 dark:text-[#6e7681]" aria-hidden="true">
+                <path d="M3.5 6.25 8 10.5l4.5-4.25" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <main className="mx-auto max-w-6xl px-4 pb-16 pt-5">
+          <p className="text-xs text-[#8c959f] dark:text-[#6e7681]">
+            {isFiltered
+              ? <>筛选出 <span className="font-medium text-[#57606a] tabular-nums dark:text-[#8b949e]">{filtered.length}</span> / {total} 个项目{cat !== 'all' && ' · ' + (data.categories.find(c => c.id === cat) || {}).name}</>
+              : <>共 <span className="font-medium text-[#57606a] tabular-nums dark:text-[#8b949e]">{total}</span> 个项目 · 按收藏时间倒序</>}
+          </p>
+
+          {filtered.length > 0 ? (
+            <div className="mt-3 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+              {filtered.map((r, i) => <RepoCard key={r.full} r={r} i={i} />)}
+            </div>
+          ) : (
+            <div className="py-24 text-center">
+              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full border border-[#d0d7de] bg-white text-[#8c959f] shadow-sm dark:border-[#30363d] dark:bg-[#161b22] dark:text-[#6e7681]">
+                <SearchIcon className="h-7 w-7" />
+              </div>
+              <p className="mt-5 text-base font-medium text-[#24292f] dark:text-[#e6edf3]">没有找到匹配的项目</p>
+              <p className="mt-1.5 text-sm text-[#8c959f] dark:text-[#6e7681]">
+                {cat !== 'all' && (data.categories.find(c => c.id === cat) || {}).name}
+                {cat !== 'all' && q.trim() && ' · '}
+                {q.trim() && <>关键词 “{q.trim()}”</>}
+              </p>
+              <button
+                onClick={() => { setQ(''); setCat('all'); }}
+                className="mt-6 inline-flex h-9 items-center rounded-lg bg-[#0969da] px-4 text-sm font-medium text-white transition-colors duration-200 hover:bg-[#0860C2] dark:bg-[#1f6feb] dark:hover:bg-[#388bfd]"
+              >
+                清除筛选
+              </button>
+            </div>
+          )}
+        </main>
+
+        <footer className="border-t border-[#eaeef2] py-8 text-center text-xs leading-5 text-[#8c959f] transition-colors duration-300 dark:border-[#21262d] dark:text-[#6e7681]">
+          <p>
+            数据来自 <a href={REPO_URL} target="_blank" rel="noopener noreferrer" className="text-[#0969da] hover:underline dark:text-[#58a6ff]">changshiyu12138/github-stars-map</a>
+            ，由 GitHub Actions 每 6 小时自动刷新；页面加载时同步最新数据，离线时使用内置快照。
+          </p>
+        </footer>
+      </div>
+    </ThemeCtx.Provider>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+</script>
+</body>
+</html>
