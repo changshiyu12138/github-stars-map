@@ -1,5 +1,7 @@
 # 🗂️ 我的 GitHub Star 地图
 
+🌐 **在线浏览**：[https://changshiyu12138.github.io/github-stars-map/](https://changshiyu12138.github.io/github-stars-map/) · 免登录，支持搜索、分类筛选与夜间模式
+
 > 收录 **228** 个 Star 过的项目，按主题分类并逐个补上中文说明。  
 > 数据来源：GitHub API（`changshiyu12138` 的公开 Star 列表）· 最后更新 2026-12-22  
 > 🤖 由 GitHub Actions 每 6 小时自动刷新。新项目会自动归类；置信度不足的才出现在文末「🆕 待归类」。
