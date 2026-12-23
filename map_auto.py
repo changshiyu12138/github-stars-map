@@ -18,6 +18,7 @@ AUTO_NOTES = {
     "TelegramMessenger/Telegram-Android": ("mobile", "Telegram 安卓客户端的开源代码"),
     "ZJU-LLMs/Foundations-of-LLMs": ("learning", "介绍大语言模型基础知识的学习书籍"),
     "bilawalsidhu/gods-eye-view": ("tools", "在浏览器中实时模拟间谍卫星并展示空间情报。"),
+    "ccch1mneyyy/dsh-Go": ("ai-agent", "在手机上运行和管理多种AI智能体的工具"),
     "concord-net/FlClash": ("security", "基于ClashMeta的多平台代理客户端"),
     "dragon-hh/ai-boshu-crawler": ("crawl-browser", "抓取B站、抖音等平台创作者数据的AI工作流"),
     "du-du-wang/silicon-canvas": ("ai-infra", "用于生成芯片架构和数据流等可视化图像的AI工具"),
