@@ -18,6 +18,7 @@ AUTO_NOTES = {
     "TNT-Likely/PanWatch": ("finance", "AI 驱动的股票盯盘与持仓分析工具"),
     "TelegramMessenger/Telegram-Android": ("mobile", "Telegram 安卓客户端的开源代码"),
     "Thysrael/Horizon": ("rss-news", "用 AI 自动生成中英文新闻简报的工具"),
+    "YHorizon-Robot/YHorizon-JM": ("system", "（硬件与嵌入式项目，官方无简介，待补充说明）"),
     "ZJU-LLMs/Foundations-of-LLMs": ("learning", "介绍大语言模型基础知识的学习书籍"),
     "bilawalsidhu/gods-eye-view": ("tools", "在浏览器中实时模拟间谍卫星并展示空间情报。"),
     "ccch1mneyyy/dsh-Go": ("ai-agent", "在手机上运行和管理多种AI智能体的工具"),
@@ -49,4 +50,5 @@ AUTO_NOTES = {
     "walidboulanouar/freefall": ("ai-agent", "macOS 上的语音与屏幕 AI 智能体助手"),
     "wrong-nebula/sculta": ("ai-agent", "为 AI 智能体设计的纯 Rust 3D 建模引擎"),
     "xiaoyang111222/cn-math-taxonomy": ("learning", "包含中小学数学等学科知识图谱及题库。"),
+    "xpzouying/xiaohongshu-mcp": ("ai-agent", "为小红书提供智能体工作流的 MCP 服务"),
 }
