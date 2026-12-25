@@ -34,6 +34,7 @@ AUTO_NOTES = {
     "mbsskdy/guangshanka-skill": ("ai-agent", "基于 Agent 的立体光栅卡技能实现"),
     "nya-owo/cloudy": ("media", "第三方网易云音乐桌面客户端"),
     "obra/superpowers": ("ai-agent", "用于智能体技能和开发流程的框架。"),
+    "omdsh-dev/dsh-better-goal": ("ai-agent", "为DSH提供更优的Goal智能体实现"),
     "pbakaus/impeccable": ("ai-agent", "为编码智能体提供设计词汇和审查工具。"),
     "raymondshe/matchengine-raft": ("finance", "基于 Raft 的多种金融交易撮合引擎"),
     "rhino918/XiaoQi-Stock-Assistant": ("system", "基于 ESP32-S3 的股票行情硬件终端"),
