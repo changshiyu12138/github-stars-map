@@ -52,4 +52,5 @@ AUTO_NOTES = {
     "wrong-nebula/sculta": ("ai-agent", "为 AI 智能体设计的纯 Rust 3D 建模引擎"),
     "xiaoyang111222/cn-math-taxonomy": ("learning", "包含中小学数学等学科知识图谱及题库。"),
     "xpzouying/xiaohongshu-mcp": ("ai-agent", "为小红书提供智能体工作流的 MCP 服务"),
+    "yzddmr6/onepluspad-2pro-macos": ("system", "让一加平板 2 Pro 原生运行 macOS 系统"),
 }
