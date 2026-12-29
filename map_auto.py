@@ -13,6 +13,7 @@ AUTO_NOTES = {
     "LuYanFCP/dsh-kicad": ("ai-agent", "利用 AI 智能体在 KiCad 中自动设计 PCB 电路板。"),
     "OpenMontageInc/OpenMontage": ("ai-agent", "AI 智能体驱动的视频制作系统，集成多种生产工具。"),
     "Panniantong/Agent-Reach": ("ai-agent", "让 AI 智能体通过 CLI 搜索全网内容"),
+    "RemiFM/USB-LiDAR-VL53L9": ("system", "基于VL53L9激光雷达和IMU的USB硬件设备"),
     "RitOnchain/awesome-claude-trading": ("finance", "整理 Claude 相关的量化交易资源清单"),
     "Ryder191/haloflux": ("tools", "节拍驱动的科幻光环可视化动态壁纸。"),
     "Ssbullock/pcb-layout-llm": ("ai-agent", "用于 KiCad PCB 布局规划的微调大模型智能体"),
