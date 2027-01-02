@@ -16,6 +16,7 @@ AUTO_NOTES = {
     "RemiFM/USB-LiDAR-VL53L9": ("system", "基于VL53L9激光雷达和IMU的USB硬件设备"),
     "RitOnchain/awesome-claude-trading": ("finance", "整理 Claude 相关的量化交易资源清单"),
     "Ryder191/haloflux": ("tools", "节拍驱动的科幻光环可视化动态壁纸。"),
+    "SenmuuuuW/dsh-Grind": ("ai-agent", "基于 DeepSeek Harness 的 AI 白板导师助手"),
     "Ssbullock/pcb-layout-llm": ("ai-agent", "用于 KiCad PCB 布局规划的微调大模型智能体"),
     "TNT-Likely/PanWatch": ("finance", "AI 驱动的股票盯盘与持仓分析工具"),
     "TelegramMessenger/Telegram-Android": ("mobile", "Telegram 安卓客户端的开源代码"),
