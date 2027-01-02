@@ -35,6 +35,7 @@ AUTO_NOTES = {
     "google-gemini/demolab": ("ai-agent", "用于构建和复现 Gemini 模型演示的技能与脚本"),
     "google-labs-code/stitch-skills": ("ai-agent", "为 Stitch MCP 提供智能体技能库"),
     "heartleo/zlib": ("reading", "Z-Library 电子书搜索下载及推送工具"),
+    "jazzenchen/agent-hud-open": ("ai-agent", "多平台 AI 编码助手状态监控 HUD 工具"),
     "komako-workshop/stringers": ("ai-agent", "为 AI 智能体开发提供移动端 UI 组件和工作流"),
     "makepad/relax": ("system", "用 Rust 实现的 JIT 编译器"),
     "margbug01/MyDouyin": ("media", "原生抖音与红果短剧桌面客户端"),
